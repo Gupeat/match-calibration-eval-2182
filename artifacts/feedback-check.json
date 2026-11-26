@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "rows": 4000,
+  "events": 4000,
+  "event_counts": {
+    "manager_adopted": 782,
+    "matchmaking_or_deal": 271,
+    "member_interested": 1181,
+    "rejected_or_not_interested": 1766
+  },
+  "consensus": 3975,
+  "disagreements": 25,
+  "adjudicated": 25,
+  "reference_matches": 3964,
+  "reference_agreement_rate": 0.991,
+  "evidence_missing": 0,
+  "raw_label_files": [
+    "annotator-a.jsonl",
+    "annotator-b.jsonl",
+    "adjudicator.jsonl"
+  ],
+  "no_feedback_excluded": 922
+}

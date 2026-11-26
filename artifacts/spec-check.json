@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "path": "docs/ANNOTATION-SPEC.md",
+  "bytes": 16066,
+  "sha256": "7c9c439894dac0df1c6459fb5b63752d88c01c80bed1ded6cf8877a45f6c46e1",
+  "positive": 12,
+  "negative": 12,
+  "examples": 24,
+  "per_level": {
+    "0": {
+      "positive": 3,
+      "negative": 3
+    },
+    "1": {
+      "positive": 3,
+      "negative": 3
+    },
+    "2": {
+      "positive": 3,
+      "negative": 3
+    },
+    "3": {
+      "positive": 3,
+      "negative": 3
+    }
+  },
+  "errors": [],
+  "counted_examples": [
+    "P0-1",
+    "P0-2",
+    "P0-3",
+    "P1-1",
+    "P1-2",
+    "P1-3",
+    "P2-1",
+    "P2-2",
+    "P2-3",
+    "P3-1",
+    "P3-2",
+    "P3-3",
+    "N0-1",
+    "N0-2",
+    "N0-3",
+    "N1-1",
+    "N1-2",
+    "N1-3",
+    "N2-1",
+    "N2-2",
+    "N2-3",
+    "N3-1",
+    "N3-2",
+    "N3-3"
+  ]
+}

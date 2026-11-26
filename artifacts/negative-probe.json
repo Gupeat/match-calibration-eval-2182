@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "score_tamper",
+      "expected_check": "production_score",
+      "validator_status": "FAIL",
+      "target_check_ok": false,
+      "failed_checks": [
+        "production_score",
+        "csv_match"
+      ],
+      "passed": true
+    },
+    {
+      "case": "rank_tamper",
+      "expected_check": "production_rank",
+      "validator_status": "FAIL",
+      "target_check_ok": false,
+      "failed_checks": [
+        "schema",
+        "production_rank",
+        "csv_match"
+      ],
+      "passed": true
+    },
+    {
+      "case": "unadjudicated_disagreement",
+      "expected_check": "label_contract",
+      "validator_status": "FAIL",
+      "target_check_ok": false,
+      "failed_checks": [
+        "schema",
+        "label_contract",
+        "csv_match"
+      ],
+      "passed": true
+    },
+    {
+      "case": "missing_row",
+      "expected_check": "row_counts",
+      "validator_status": "FAIL",
+      "target_check_ok": false,
+      "failed_checks": [
+        "row_counts",
+        "production_rank",
+        "feedback_alignment",
+        "csv_match"
+      ],
+      "passed": true
+    },
+    {
+      "case": "feature_out_of_range",
+      "expected_check": "row_counts",
+      "validator_status": "FAIL",
+      "target_check_ok": false,
+      "failed_checks": [
+        "schema",
+        "row_counts",
+        "production_score",
+        "csv_match"
+      ],
+      "passed": true
+    },
+    {
+      "case": "kappa_below_threshold",
+      "expected_check": "cohen_kappa",
+      "validator_status": "FAIL",
+      "target_check_ok": false,
+      "failed_checks": [
+        "schema",
+        "label_contract",
+        "cohen_kappa",
+        "csv_match"
+      ],
+      "passed": true
+    }
+  ],
+  "pii_detector": {
+    "injected": [
+      "mobile_cn",
+      "email",
+      "url"
+    ],
+    "detected": [
+      "email",
+      "mobile_cn",
+      "url"
+    ],
+    "passed": true
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "status": "PASS",
+  "generated_at": "2026-11-26T14:05:58+00:00",
+  "algorithm": "sha256",
+  "root": "repo",
+  "count": 38,
+  "total_bytes": 1128236,
+  "missing": [],
+  "files": [
+    {
+      "path": "data/match_eval_4000.csv",
+      "sha256": "5351baad5ae1118a851fdbbed6843b728077799c7fed8b66b49f89885cd91e43",
+      "bytes": 513735,
+      "modified_at": "2026-11-26T12:54:32+00:00"
+    },
+    {
+      "path": "data/feedback-events.csv",
+      "sha256": "d67bd4ac92ed4e238cdba3d2c78eb2563ffb489c8165db0d41b4742596af3dcd",
+      "bytes": 359613,
+      "modified_at": "2026-11-26T12:54:32+00:00"
+    },
+    {
+      "path": "data/feedback-summary.json",
+      "sha256": "45efd88112eea7e6287e60ffb139b2d72a7b0500e566d366dad4e428e520db62",
+      "bytes": 1532,
+      "modified_at": "2026-11-26T12:54:32+00:00"
+    },
+    {
+      "path": "docs/ANNOTATION-SPEC.md",
+      "sha256": "7c9c439894dac0df1c6459fb5b63752d88c01c80bed1ded6cf8877a45f6c46e1",
+      "bytes": 16066,
+      "modified_at": "2026-11-26T12:43:18+00:00"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d3dc2649117ec91fa8607e7afd112dcf3f985d74173e8073955c9c56af974cd7",
+      "bytes": 8753,
+      "modified_at": "2026-11-26T14:04:28+00:00"
+    },
+    {
+      "path": "alembic.ini",
+      "sha256": "b56840ca63739ede7a11469dd912440bd36553a283e671504a24ff03238d787b",
+      "bytes": 133,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "alembic/env.py",
+      "sha256": "7b32cd54369297e86331084718aa1d8ad07364d44bb6759ae99cccc68748bf05",
+      "bytes": 1311,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "alembic/versions/0001_match_eval.py",
+      "sha256": "c2a0aa0e78c4193284ab250a9b956306089cac2cbc86086372bcaa2758a50e9b",
+      "bytes": 12015,
+      "modified_at": "2026-11-26T12:38:46+00:00"
+    },
+    {
+      "path": "app/calibration.py",
+      "sha256": "691bcffe9fa5d5f071ceda7f8c626ee8bf625d4f8ca93189075dfdeae0823af3",
+      "bytes": 1697,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "app/config.py",
+      "sha256": "b3efd77d5b4c87e81fcaf0c8a4f3c4080e5970b6c40b2a7cf8fb476835069b6a",
+      "bytes": 461,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "app/models.py",
+      "sha256": "b9770b71106cd7756d66da79bbf7d8d75b2098d23310468b0ecbdf2948616b53",
+      "bytes": 5156,
+      "modified_at": "2026-11-26T12:38:45+00:00"
+    },
+    {
+      "path": "app/s3_match.py",
+      "sha256": "e67ce37644e94a813a9b9b1ee45fea8fd288727f3d84983eec5b694e7143d552",
+      "bytes": 1558,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "scripts/generate_eval_set.py",
+      "sha256": "0b50de46defdc0ae0b549a85075720babc58290aa2ea009a4ebe05d28cae692d",
+      "bytes": 22469,
+      "modified_at": "2026-11-26T12:43:32+00:00"
+    },
+    {
+      "path": "scripts/compute_kappa.py",
+      "sha256": "6f52263e6f15c844578797eaa03b3d06f6e35d97617e1932d893c523b9531723",
+      "bytes": 3170,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "scripts/metrics.py",
+      "sha256": "b041390d2aa326a3d3dd57cfb08ac5593216e80dacce7a062b4160e2eb2023e9",
+      "bytes": 1342,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "scripts/validate_eval.py",
+      "sha256": "2392ff499e8f257c8c80e19fa29676ac605a6ba11c9017834d7094d5291f2efb",
+      "bytes": 21408,
+      "modified_at": "2026-11-26T12:37:36+00:00"
+    },
+    {
+      "path": "scripts/check_feedback.py",
+      "sha256": "aa1f2c80c2949d6a1289540e7d3d46cfc2f03ad9bc57bfabd5c8facab1fd9849",
+      "bytes": 14559,
+      "modified_at": "2026-11-26T12:56:07+00:00"
+    },
+    {
+      "path": "scripts/check_spec.py",
+      "sha256": "44beb5eeeddc859a582a60712864dd131dcf6731a79920a702723817809f8ce7",
+      "bytes": 5012,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "scripts/scan_pii.py",
+      "sha256": "7de99895560fe02e0777e822dd528038d4cf498001a5ce63012e5560be6379a8",
+      "bytes": 5358,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "scripts/negative_probe.py",
+      "sha256": "5c638ad64b2e6578d06bedbf4bd6f706f8467b2efa281e4533996b450f0b95be",
+      "bytes": 7140,
+      "modified_at": "2026-11-26T12:39:10+00:00"
+    },
+    {
+      "path": "scripts/pg_runtime.py",
+      "sha256": "a1a80b9b55c740aff53bd235c9afe99cdf852ac941613b97bc45f27a45b7c27a",
+      "bytes": 1100,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "scripts/run_acceptance.py",
+      "sha256": "0d32164712caf7491a12b0e2f4f2ce749da4bb36d62b46ac317a5e7a52964884",
+      "bytes": 32998,
+      "modified_at": "2026-11-26T12:39:46+00:00"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "0d0f9bf08443bbb51130d543d343dcc046e5632a63d2d82070ce632a5d6f1ed9",
+      "bytes": 525,
+      "modified_at": "2026-11-26T12:30:16+00:00"
+    },
+    {
+      "path": "artifacts/acceptance-started.json",
+      "sha256": "acb3b6d37f0491e3cad749ba3523c0041f2a5b23ed0c064a03ce17019b478f98",
+      "bytes": 275,
+      "modified_at": "2026-11-26T14:04:38+00:00"
+    },
+    {
+      "path": "artifacts/acceptance.json",
+      "sha256": "c77c26d2537314c8baea21caa5e110a3eb171766444b1db29ae655c8eec2d28d",
+      "bytes": 3267,
+      "modified_at": "2026-11-26T14:05:58+00:00"
+    },
+    {
+      "path": "artifacts/acceptance-progress.jsonl",
+      "sha256": "e8984a2cce988a6c00f81b3e61075b9607e694f948631f1fcf6d5b6fa38b4c29",
+      "bytes": 1845,
+      "modified_at": "2026-11-26T14:05:58+00:00"
+    },
+    {
+      "path": "artifacts/environment.json",
+      "sha256": "b910c5a20d0ef5c65bee4adbf2e45c577bf743d222e830356b60091c123ea73f",
+      "bytes": 327,
+      "modified_at": "2026-11-26T14:04:38+00:00"
+    },
+    {
+      "path": "artifacts/migration.json",
+      "sha256": "434d6341ab3792212dc516857ea9b2cc2e2c8160502f006467405949ee5a0530",
+      "bytes": 593,
+      "modified_at": "2026-11-26T14:04:46+00:00"
+    },
+    {
+      "path": "artifacts/repro-check.json",
+      "sha256": "9dbe7f627c435f32f76b9a1b216405e14491fe64d28a121b54262a69300608dd",
+      "bytes": 10511,
+      "modified_at": "2026-11-26T14:04:47+00:00"
+    },
+    {
+      "path": "artifacts/pytest.txt",
+      "sha256": "81dd05dc9e893a80ffe84175aead7415ccbcda73a8bd1be006c0c95d315b46cf",
+      "bytes": 104,
+      "modified_at": "2026-11-26T14:05:38+00:00"
+    },
+    {
+      "path": "artifacts/annotation-metrics.json",
+      "sha256": "c57c9bfe0f29033570c88347e790b296538d55f0d1edb191ceaffdf5962fcb98",
+      "bytes": 422,
+      "modified_at": "2026-11-26T14:05:39+00:00"
+    },
+    {
+      "path": "artifacts/validation.json",
+      "sha256": "8f313c227075e05ae6e9710fbcec3c898b8367aa3af5629bdbd1a2e3baf20e02",
+      "bytes": 11160,
+      "modified_at": "2026-11-26T14:05:42+00:00"
+    },
+    {
+      "path": "artifacts/spec-check.json",
+      "sha256": "060b8acf35d8df7ff414bc532c68f44436b78d1a64090105cfba8d9bff2a6fa2",
+      "bytes": 855,
+      "modified_at": "2026-11-26T14:05:56+00:00"
+    },
+    {
+      "path": "artifacts/pii-scan.json",
+      "sha256": "3ab0edee30bae2164d8bc8958cdd95d2d2137752f57ac2de63b22145cd907522",
+      "bytes": 13324,
+      "modified_at": "2026-11-26T14:05:57+00:00"
+    },
+    {
+      "path": "artifacts/negative-probe.json",
+      "sha256": "468c98e1b94b111fe74e5d53afdd3fe8ab109a75104ae4c71299a106be6a5fe4",
+      "bytes": 2026,
+      "modified_at": "2026-11-26T14:05:56+00:00"
+    },
+    {
+      "path": "artifacts/feedback-check.json",
+      "sha256": "b9b29c94c1a6df012c3a72f10d9637ed8c1270a0770dd16f98dfc9b900678c40",
+      "bytes": 543,
+      "modified_at": "2026-11-26T14:04:47+00:00"
+    },
+    {
+      "path": "artifacts/steps.json",
+      "sha256": "e9784b7136ee82dbf658f688fa5ea92cca14f1691febc0c257adfd0c8946d9fd",
+      "bytes": 43918,
+      "modified_at": "2026-11-26T14:05:58+00:00"
+    },
+    {
+      "path": "artifacts/ACCEPTANCE.md",
+      "sha256": "88f7fc9a3047f3380db3fbc9db9fd426be2f6af5275017342104fe6a9af33999",
+      "bytes": 1955,
+      "modified_at": "2026-11-26T14:05:58+00:00"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "command": "python -m alembic upgrade head",
+  "server_version": "16.2",
+  "revision": "0001_match_eval",
+  "rows": 4000,
+  "demands": 200,
+  "pairs_per_demand": {
+    "20": 200
+  },
+  "columns": 30,
+  "feature_columns": 9,
+  "constraints": 11,
+  "label_sources": {
+    "adjudicated": 25,
+    "consensus": 3975
+  },
+  "relevance": {
+    "0": 1730,
+    "1": 1217,
+    "2": 782,
+    "3": 271
+  },
+  "score_min": "6.7198",
+  "score_max": "64.7333",
+  "exit_code": 0,
+  "duration_seconds": 2.408,
+  "captured_at": "2026-11-26T14:04:46+00:00"
+}

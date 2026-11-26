@@ -1,0 +1,34 @@
+{
+  "dataset_version": "sim-calib-1",
+  "evaluation_csv_sha256": "5351baad5ae1118a851fdbbed6843b728077799c7fed8b66b49f89885cd91e43",
+  "events_csv_sha256": "d67bd4ac92ed4e238cdba3d2c78eb2563ffb489c8165db0d41b4742596af3dcd",
+  "pool_rows": 4922,
+  "no_feedback_excluded": 922,
+  "included_rows": 4000,
+  "pool_size_per_demand": 30,
+  "no_feedback_rate": 0.18,
+  "event_to_relevance_reference_only": {
+    "rejected_or_not_interested": 0,
+    "member_interested": 1,
+    "manager_adopted": 2,
+    "matchmaking_or_deal": 3
+  },
+  "event_counts": {
+    "manager_adopted": 782,
+    "matchmaking_or_deal": 271,
+    "member_interested": 1181,
+    "rejected_or_not_interested": 1766
+  },
+  "consensus_overridden": 0,
+  "excluded_pairs_file": "data/annotation/no-feedback-excluded.jsonl",
+  "excluded_pairs_sha256": "29ad19dbb43f6208b14f30b9790575c7a48fc7efa24d401eb5e48c47b3d81f26",
+  "excluded_pairs": 922,
+  "adjudicated_reference_mismatches": 0,
+  "consensus_reference_mismatches": 0,
+  "annotation_raw_label_sha256": {
+    "annotator-a.jsonl": "d6b4b08b3e9ba32807e93360e7a08f491f34befe93e2cd70487ebcc7e4dfd6c9",
+    "annotator-b.jsonl": "58376ae8ab380f30b4c807136a48fcfc731a480cb51187a4e129bf28a8eed1c0",
+    "adjudicator.jsonl": "40f95708ffde2ea0a5f26a4902ee1aaaa21162f93a11e778d5c5a9a3761f35eb"
+  },
+  "note": "Feedback events are the inclusion record, kept per pair in data/feedback-events.csv. Annotators read the evidence narrative, not this event code; relevance comes from the independent label files in data/annotation/raw/."
+}

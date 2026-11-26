@@ -1,0 +1,25 @@
+{
+  "materials_version": "ann-materials-2",
+  "batches": 8,
+  "demands": 200,
+  "pairs": 4000,
+  "by_level": {
+    "0": 1766,
+    "1": 1181,
+    "2": 782,
+    "3": 271
+  },
+  "unique_evidence": 4000,
+  "normalized_unique": 3016,
+  "excluded_pairs": 922,
+  "files": {
+    "batch-01.txt": "79231868a01022b692f8ef646d34ef03d72c9ff7fb6a7cc282aa031b8325b271",
+    "batch-02.txt": "04c3eee65378573db60b2b3f222a26fe79b9db7a2cef6c91a894f3ea79539c15",
+    "batch-03.txt": "bee1bcbf359d7b09b0c0b3e1122c0028a36a713e477386e1e85c03223a2f6c0a",
+    "batch-04.txt": "c8658c68ce41e86b5987d5060996205d2aeac361f685b2a8e1d646beefb6e63d",
+    "batch-05.txt": "81da42e92f4a982e4dfe7437e8446f729d97b0bc5af19399251658dbf275df5b",
+    "batch-06.txt": "8d6f9f771bd97e5354f0c531542664cd30597dc45e04291584a73f3648aafc36",
+    "batch-07.txt": "90f4b2070960f315c514d35091a5dadf49692aa0e5723b52b6e0a0371aaeee62",
+    "batch-08.txt": "30edb20aa49e2d70af4ff4dd270def88a29374fccca6e307ac4ea1caba183091"
+  }
+}

@@ -1,0 +1,14 @@
+{"at": "2026-11-26T14:04:38+00:00", "event": "started", "status": "STARTED", "artifact": "artifacts/acceptance-started.json"}
+{"at": "2026-11-26T14:04:38+00:00", "event": "environment", "python": "3.12.14"}
+{"at": "2026-11-26T14:04:44+00:00", "event": "postgres_started", "server": "temporary PostgreSQL 16"}
+{"at": "2026-11-26T14:04:46+00:00", "event": "step_finished", "name": "migration_upgrade", "exit_code": 0, "result": "PASS", "duration_seconds": 2.408}
+{"at": "2026-11-26T14:04:46+00:00", "event": "migration_checked", "rows": 4000, "demands": 200}
+{"at": "2026-11-26T14:04:47+00:00", "event": "step_finished", "name": "generator_repro", "exit_code": 0, "result": "PASS", "duration_seconds": 0.84}
+{"at": "2026-11-26T14:04:47+00:00", "event": "step_finished", "name": "feedback_consistency", "exit_code": 0, "result": "PASS", "duration_seconds": 0.334}
+{"at": "2026-11-26T14:05:38+00:00", "event": "step_finished", "name": "pytest", "exit_code": 0, "result": "PASS", "duration_seconds": 50.68}
+{"at": "2026-11-26T14:05:39+00:00", "event": "step_finished", "name": "kappa_recompute", "exit_code": 0, "result": "PASS", "duration_seconds": 0.893}
+{"at": "2026-11-26T14:05:42+00:00", "event": "step_finished", "name": "validator", "exit_code": 0, "result": "PASS", "duration_seconds": 3.073}
+{"at": "2026-11-26T14:05:56+00:00", "event": "step_finished", "name": "negative_probes", "exit_code": 0, "result": "PASS", "duration_seconds": 13.859}
+{"at": "2026-11-26T14:05:56+00:00", "event": "step_finished", "name": "annotation_spec", "exit_code": 0, "result": "PASS", "duration_seconds": 0.179}
+{"at": "2026-11-26T14:05:57+00:00", "event": "step_finished", "name": "pii_scan", "exit_code": 0, "result": "PASS", "duration_seconds": 1.227}
+{"at": "2026-11-26T14:05:58+00:00", "event": "finished", "status": "PASS", "failures": []}

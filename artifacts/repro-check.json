@@ -1,0 +1,275 @@
+{
+  "status": "PASS",
+  "csv_sha256": "5351baad5ae1118a851fdbbed6843b728077799c7fed8b66b49f89885cd91e43",
+  "captured_at": "2026-11-26T14:04:47+00:00",
+  "rows": 4000,
+  "demand_cards": 200,
+  "pairs_per_demand_min": 20,
+  "pairs_per_demand_max": 20,
+  "disagreements": 25,
+  "consensus": 3975,
+  "adjudicated": 25,
+  "kappa": {
+    "n": 4000,
+    "agreements": 3975,
+    "disagreements": 25,
+    "observed_agreement": 0.99375,
+    "expected_agreement": 0.323254,
+    "kappa": 0.990765,
+    "counts_a": {
+      "0": 1746,
+      "1": 1201,
+      "2": 782,
+      "3": 271
+    },
+    "counts_b": {
+      "0": 1739,
+      "1": 1208,
+      "2": 782,
+      "3": 271
+    }
+  },
+  "relevance_counts": {
+    "0": 1730,
+    "1": 1217,
+    "2": 782,
+    "3": 271
+  },
+  "annotator_a_counts": {
+    "0": 1746,
+    "1": 1201,
+    "2": 782,
+    "3": 271
+  },
+  "annotator_b_counts": {
+    "0": 1739,
+    "1": 1208,
+    "2": 782,
+    "3": 271
+  },
+  "sha256": "5351baad5ae1118a851fdbbed6843b728077799c7fed8b66b49f89885cd91e43",
+  "bytes": 513735,
+  "events_sha256": "d67bd4ac92ed4e238cdba3d2c78eb2563ffb489c8165db0d41b4742596af3dcd",
+  "events_bytes": 359613,
+  "dataset_version": "sim-calib-1",
+  "annotation": {
+    "method": "independent annotation sessions; see docs/ANNOTATION-SPEC.md §5",
+    "raw_label_sha256": {
+      "annotator-a.jsonl": "d6b4b08b3e9ba32807e93360e7a08f491f34befe93e2cd70487ebcc7e4dfd6c9",
+      "annotator-b.jsonl": "58376ae8ab380f30b4c807136a48fcfc731a480cb51187a4e129bf28a8eed1c0",
+      "adjudicator.jsonl": "40f95708ffde2ea0a5f26a4902ee1aaaa21162f93a11e778d5c5a9a3761f35eb"
+    },
+    "sessions": {
+      "method": "two independent annotation sessions per batch plus a third independent adjudication session",
+      "materials": {
+        "version": "ann-materials-2",
+        "manifest": "data/annotation/materials/manifest.json",
+        "manifest_sha256": "5e4a508c210c17109e6000e49b0913dff6ac5707ef72a176cfddfed4a1a938ea",
+        "batches": 8,
+        "demands": 200,
+        "pairs": 4000,
+        "unique_evidence": 4000,
+        "excluded_pairs": 922
+      },
+      "annotators": {
+        "A": [
+          {
+            "session_name": "ann2-a-b01",
+            "annotator_id": "ANN-A-01",
+            "batch": 1,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/a-batch-01.jsonl",
+            "sha256": "c525806c4f9fbdd9a145c3cc31034fb13c961a791d3a59ba04addfa076b16cab",
+            "bytes": 162223,
+            "completed_at_utc_from_mtime": "2026-11-26T12:41:06.125421+00:00"
+          },
+          {
+            "session_name": "ann2-a-b02",
+            "annotator_id": "ANN-A-02",
+            "batch": 2,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/a-batch-02.jsonl",
+            "sha256": "27fdbbb9957f392dbf2debc0762cf053ff137904e1f21bca4be49ba5fb298946",
+            "bytes": 107295,
+            "completed_at_utc_from_mtime": "2026-11-26T12:39:44.137964+00:00"
+          },
+          {
+            "session_name": "ann2-a-b03",
+            "annotator_id": "ANN-A-03",
+            "batch": 3,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/a-batch-03.jsonl",
+            "sha256": "6d62d0ddeba43548e9ba334c30f2e56c6a6f96d4b1c6f00fbde592ef4e46d239",
+            "bytes": 117199,
+            "completed_at_utc_from_mtime": "2026-11-26T12:41:29.348273+00:00"
+          },
+          {
+            "session_name": "ann2-a-b04",
+            "annotator_id": "ANN-A-04",
+            "batch": 4,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/a-batch-04.jsonl",
+            "sha256": "1544848286d83493b9ebf471898bc56743a48507b19392b710f69379ae859c79",
+            "bytes": 200969,
+            "completed_at_utc_from_mtime": "2026-11-26T12:44:21.341993+00:00"
+          },
+          {
+            "session_name": "ann2-a-b05",
+            "annotator_id": "ANN-A-05",
+            "batch": 5,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/a-batch-05.jsonl",
+            "sha256": "8d7f342d49ee73e488c6eac133aa495a880eb34ca4b866dfbf2eae333d05d63e",
+            "bytes": 180577,
+            "completed_at_utc_from_mtime": "2026-11-26T12:48:31.880662+00:00"
+          },
+          {
+            "session_name": "ann2-a-b06",
+            "annotator_id": "ANN-A-06",
+            "batch": 6,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/a-batch-06.jsonl",
+            "sha256": "219bf8b784e77fc28547ce7c7274265a0f9b19cb2a7a397563b1d60435784f6c",
+            "bytes": 254454,
+            "completed_at_utc_from_mtime": "2026-11-26T12:47:17.308598+00:00"
+          },
+          {
+            "session_name": "ann2-a-b07",
+            "annotator_id": "ANN-A-07",
+            "batch": 7,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/a-batch-07.jsonl",
+            "sha256": "17756a11216e426beac921822963441e9156fad8dcc0df0067e12f6609c42266",
+            "bytes": 224594,
+            "completed_at_utc_from_mtime": "2026-11-26T12:48:30.511264+00:00"
+          },
+          {
+            "session_name": "ann2-a-b08",
+            "annotator_id": "ANN-A-08",
+            "batch": 8,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/a-batch-08.jsonl",
+            "sha256": "d621f30fd4bbf6a8f728e9fab6f821fab7a2b62e67050be3f0d1a4ca583c2ba0",
+            "bytes": 184803,
+            "completed_at_utc_from_mtime": "2026-11-26T12:49:04.682564+00:00"
+          }
+        ],
+        "B": [
+          {
+            "session_name": "ann2-b-b01",
+            "annotator_id": "ANN-B-01",
+            "batch": 1,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/b-batch-01.jsonl",
+            "sha256": "ea7904125d5710962e65f3a934e06d02429248fa2012e0731c7d0fc41158ffaa",
+            "bytes": 124866,
+            "completed_at_utc_from_mtime": "2026-11-26T12:42:19.754071+00:00"
+          },
+          {
+            "session_name": "ann2-b-b02",
+            "annotator_id": "ANN-B-02",
+            "batch": 2,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/b-batch-02.jsonl",
+            "sha256": "1c317868c7370fe26670ebc4d4997cf5b134ebd7d15bb448fd70e2406b5df47c",
+            "bytes": 113598,
+            "completed_at_utc_from_mtime": "2026-11-26T12:43:22.141560+00:00"
+          },
+          {
+            "session_name": "ann2-b-b03",
+            "annotator_id": "ANN-B-03",
+            "batch": 3,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/b-batch-03.jsonl",
+            "sha256": "ebaddebccd12e7525ffec6c8262ab077c1099c2980382a3af122f339efc549ca",
+            "bytes": 116846,
+            "completed_at_utc_from_mtime": "2026-11-26T12:39:36.914032+00:00"
+          },
+          {
+            "session_name": "ann2-b-b04",
+            "annotator_id": "ANN-B-04",
+            "batch": 4,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/b-batch-04.jsonl",
+            "sha256": "1a518a36fbd99d9808ae5688a66ad5744aff2ed310697e722fe70574cade22bf",
+            "bytes": 162146,
+            "completed_at_utc_from_mtime": "2026-11-26T12:48:42.528052+00:00"
+          },
+          {
+            "session_name": "ann2-b-b05",
+            "annotator_id": "ANN-B-05",
+            "batch": 5,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/b-batch-05.jsonl",
+            "sha256": "37e79e69ab56fa7b57553fe8cf0a27881b8ea8d735b4c70f304894f6e8e28696",
+            "bytes": 166596,
+            "completed_at_utc_from_mtime": "2026-11-26T12:47:23.942957+00:00"
+          },
+          {
+            "session_name": "ann2-b-b06",
+            "annotator_id": "ANN-B-06",
+            "batch": 6,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/b-batch-06.jsonl",
+            "sha256": "2259f5b7d1c9f32ef84fd8f8d31f4627053fe17c0e21e4568a1fba1b54e35a42",
+            "bytes": 146990,
+            "completed_at_utc_from_mtime": "2026-11-26T12:51:12.244850+00:00"
+          },
+          {
+            "session_name": "ann2-b-b07",
+            "annotator_id": "ANN-B-07",
+            "batch": 7,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/b-batch-07.jsonl",
+            "sha256": "e430563023d65bba0abdb20807239ec00bfc1ea314b9741adf2d5557008b59b9",
+            "bytes": 124071,
+            "completed_at_utc_from_mtime": "2026-11-26T12:50:13.837519+00:00"
+          },
+          {
+            "session_name": "ann2-b-b08",
+            "annotator_id": "ANN-B-08",
+            "batch": 8,
+            "rows": 500,
+            "path": "data/annotation/raw/partial/b-batch-08.jsonl",
+            "sha256": "9079ba042d13500a3f8fd221ffba6656487b0f914c298d29f711f24f2a3be8b6",
+            "bytes": 220478,
+            "completed_at_utc_from_mtime": "2026-11-26T12:50:48.219486+00:00"
+          }
+        ]
+      },
+      "adjudicator": {
+        "session_name": "adjudicator-2182",
+        "adjudicator_id": "ADJ-01",
+        "rows": 25,
+        "path": "data/annotation/raw/adjudicator.jsonl",
+        "sha256": "40f95708ffde2ea0a5f26a4902ee1aaaa21162f93a11e778d5c5a9a3761f35eb",
+        "bytes": 6897,
+        "completed_at_utc_from_mtime": "2026-11-26T12:53:09.063803+00:00",
+        "note": "Third independent session; packet contains only A!=B pairs."
+      },
+      "timestamp_note": "completed_at_utc_from_mtime is the output file's last write time; the runner did not expose session start times, so this file does not claim session duration."
+    },
+    "adjudication_rule": "third independent session decides only the rows where A != B"
+  },
+  "feedback": {
+    "pool_rows": 4922,
+    "no_feedback_excluded": 922,
+    "included_rows": 4000,
+    "pool_size_per_demand": 30,
+    "no_feedback_rate": 0.18,
+    "mapping": {
+      "rejected_or_not_interested": 0,
+      "member_interested": 1,
+      "manager_adopted": 2,
+      "matchmaking_or_deal": 3
+    },
+    "event_counts": {
+      "manager_adopted": 782,
+      "matchmaking_or_deal": 271,
+      "member_interested": 1181,
+      "rejected_or_not_interested": 1766
+    }
+  },
+  "excluded_pairs_sha256": "29ad19dbb43f6208b14f30b9790575c7a48fc7efa24d401eb5e48c47b3d81f26",
+  "check": "PASS"
+}

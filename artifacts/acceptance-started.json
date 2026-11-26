@@ -1,0 +1,7 @@
+{
+  "status": "STARTED",
+  "phase": "started",
+  "started_at": "2026-11-26T14:04:38+00:00",
+  "reason": "acceptance runner started; this record is written before any check",
+  "note": "The final PASS/FAIL is artifacts/acceptance.json; this is not a failure record."
+}

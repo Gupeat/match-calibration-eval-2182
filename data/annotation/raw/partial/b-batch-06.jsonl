@@ -1,0 +1,500 @@
+{"demand_pid":"D0126","candidate_pid":"C0016","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0016","basis":"F-D0126-C0016：证据只有「会员主动询问候选在数据治理、绿色低碳上的案例与渠道代理、供应链采购资源的合作方式，表示愿意进一步沟通」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0020","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0020","basis":"F-D0126-C0020：证据显示「会员在平台工单直接拒绝进一步沟通」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0038","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0038","basis":"F-D0126-C0038：「会员主动询问候选近期的活跃度与历史对接成功率的合作方式，表示愿意进一步沟通」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0071","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0071","basis":"F-D0126-C0071：「会员要求关闭该推荐」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0126","candidate_pid":"C0126","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0126","basis":"F-D0126-C0126：证据记录「双方已完成撮合登记并召开首次会议」，撮合登记/成交凭证已发生，故判 3 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0131","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0131","basis":"F-D0126-C0131：该条证据「候选进入撮合流程，双方约定后续对接」已越过采纳阶段进入撮合，判定 3 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0151","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0151","basis":"F-D0126-C0151：该配对已有采纳登记（「会员表示愿意合作，经理采纳并登记」），未产生撮合或成交，按 2 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0186","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0186","basis":"F-D0126-C0186：该配对已有采纳登记（「会员愿意推进，经理完成采纳登记并补充对接角色」），未产生撮合或成交，按 2 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0195","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0195","basis":"F-D0126-C0195：证据显示「经理复核后驳回 C0195，备注“区域覆盖不足”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0210","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0210","basis":"F-D0126-C0210：会员给出「会员回复“愿意进一步了解”，并要求经理转交候选的企业服务项目经验与数据治理、智能制造方向的资料」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0220","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0220","basis":"F-D0126-C0220：「会员在微信沟通回复“稍后了解”，要求保留候选的消费零售背景与华北、华中覆盖的资料」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0221","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0221","basis":"F-D0126-C0221：该反馈以「会员在站内信点击“感兴趣”并留言“先保持联系”」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0272","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0272","basis":"F-D0126-C0272：「会员查看候选近期的活跃度与历史对接成功率后留下“先保持联系”的意向」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0303","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0303","basis":"F-D0126-C0303：证据显示「经理复核后采纳 C0303，推荐理由为候选近期的活跃度与历史对接成功率」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0315","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0315","basis":"F-D0126-C0315：会员给出「会员主动询问候选近期的活跃度与历史对接成功率的合作方式，表示愿意进一步沟通」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0323","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0323","basis":"F-D0126-C0323：该条只有会员的「会员查看候选的信息技术背景与华东、华中覆盖后留下“先保持联系”的意向」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0126","candidate_pid":"C0329","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0329","basis":"F-D0126-C0329：反馈中「会员经理在微信沟通确认会员“目前不推进”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0351","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0351","basis":"F-D0126-C0351：该条只有会员的「会员在站内信表示“可以安排一次沟通”，并询问需求卡的会员运营、智能制造方向与候选的联合营销、供应链采购方式」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0126","candidate_pid":"C0355","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0355","basis":"F-D0126-C0355：证据记录「会员查看候选近期的活跃度与历史对接成功率后留下“先保持联系”的意向」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0126","candidate_pid":"C0359","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0126-C0359","basis":"F-D0126-C0359：证据显示「经理复核后采纳 C0359，加入推荐清单」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0009","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0009","basis":"F-D0127-C0009：证据记录「会员在线下拜访直接拒绝进一步沟通」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0011","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0011","basis":"F-D0127-C0011：证据记录「会员在站内信回复“稍后了解”，要求保留候选近期的活跃度与历史对接成功率的资料」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0025","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0025","basis":"F-D0127-C0025：该条证据「候选进入撮合流程，双方约定后续对接」已越过采纳阶段进入撮合，判定 3 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0059","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0059","basis":"F-D0127-C0059：该反馈以「会员在微信沟通表示“可以安排一次沟通”，并询问需求卡的绿色低碳、私域增长方向与候选的联合营销、投资孵化方式」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0076","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0076","basis":"F-D0127-C0076：会员给出「会员在平台工单表示“可以安排一次沟通”，并询问候选在会员运营、绿色低碳上的案例与联合营销、技术合作资源」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0090","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0090","basis":"F-D0127-C0090：采纳动作已登记（「经理复核采纳并发出对接邀请，对方已接受」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0105","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0105","basis":"F-D0127-C0105：该条只有会员的「会员在平台工单点击“感兴趣”并留言“先保持联系”」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0127","candidate_pid":"C0110","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0110","basis":"F-D0127-C0110：证据显示「会员查看候选的金融服务项目经验与数据治理、供应链金融方向后表示“先不看了”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0144","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0144","basis":"F-D0127-C0144：该条证据「经理采纳后双方进入撮合，首次会议已完成」已越过采纳阶段进入撮合，判定 3 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0164","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0164","basis":"F-D0127-C0164：该配对已有采纳登记（「经理复核后采纳 C0164，加入推荐清单」），未产生撮合或成交，按 2 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0196","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0196","basis":"F-D0127-C0196：该条只有会员的「会员在线下拜访表示“可以安排一次沟通”，并询问候选在华东、华北的落地案例与渠道代理、供应链采购经验」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0127","candidate_pid":"C0202","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0202","basis":"F-D0127-C0202：会员给出「会员主动询问候选在华中的落地案例与供应链采购、投资孵化经验的合作方式，表示愿意进一步沟通」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0223","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0223","basis":"F-D0127-C0223：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0236","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0236","basis":"F-D0127-C0236：证据显示「会员在平台工单直接拒绝进一步沟通」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0244","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0244","basis":"F-D0127-C0244：反馈中「会员查看候选近期的活跃度与历史对接成功率后表示“不感兴趣”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0257","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0257","basis":"F-D0127-C0257：「会员愿意推进，经理完成采纳登记并补充对接角色」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0259","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0259","basis":"F-D0127-C0259：该条只有会员的「会员回复“稍后了解”，并要求经理转交候选的汽车出行项目经验与会员运营、数据治理方向的资料」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0127","candidate_pid":"C0276","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0276","basis":"F-D0127-C0276：「会员要求关闭该推荐」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0127","candidate_pid":"C0287","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0287","basis":"F-D0127-C0287：该条只有会员的「会员表示愿意进一步了解，经理已转交资料，尚未提交复核结论」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0127","candidate_pid":"C0305","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0127-C0305","basis":"F-D0127-C0305：证据记录「会员在站内信回复“稍后了解”，要求保留候选在华南的落地案例与渠道代理、投资孵化经验的资料」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0008","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0008","basis":"F-D0128-C0008：证据记录「会员在站内信回复“暂不考虑”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0042","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0042","basis":"F-D0128-C0042：证据显示「会员表示愿意合作，经理采纳并登记」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0044","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0044","basis":"F-D0128-C0044：「经理复核后驳回 C0044，备注“赛道不符”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0052","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0052","basis":"F-D0128-C0052：该条反馈以「会员查看候选的汽车出行项目经验与会员运营、跨境贸易方向后表示“不感兴趣”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0128","candidate_pid":"C0054","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0054","basis":"F-D0128-C0054：采纳动作已登记（「会员愿意推进，经理完成采纳登记并补充对接角色」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0058","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0058","basis":"F-D0128-C0058：该反馈以「会员主动询问候选在会员运营、跨境贸易上的案例与渠道代理、供应链采购资源的合作方式，表示愿意进一步沟通」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0073","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0073","basis":"F-D0128-C0073：证据记录「会员在站内信点击“感兴趣”并留言“先保持联系”」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0094","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0094","basis":"F-D0128-C0094：反馈记录「经理复核采纳，安排后续对接」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0097","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0097","basis":"F-D0128-C0097：该条只有会员的「会员在站内信点击“感兴趣”并留言“先保持联系”」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0128","candidate_pid":"C0119","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0119","basis":"F-D0128-C0119：证据明确出现「会员要求关闭该推荐」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0134","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0134","basis":"F-D0128-C0134：证据记录「经理复核后未推进，备注“预算与投入不匹配”，会员未再回复」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0168","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0168","basis":"F-D0128-C0168：证据明确出现「会员查看候选的能源环保背景与华南、西部覆盖后表示“没有合作意向”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0191","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0191","basis":"F-D0128-C0191：「会员查看候选近期的活跃度与历史对接成功率后表示“不感兴趣”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0204","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0204","basis":"F-D0128-C0204：「双方已完成撮合登记并召开首次会议」表明撮合已启动，是否成交不影响 3 级判定。"}
+{"demand_pid":"D0128","candidate_pid":"C0231","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0231","basis":"F-D0128-C0231：证据只有「会员在站内信回复“稍后了解”，要求保留候选在华南、华中的落地案例与联合营销、投资孵化经验的资料」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0235","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0235","basis":"F-D0128-C0235：证据显示「经理复核后驳回 C0235，备注“合作方式无法匹配”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0257","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0257","basis":"F-D0128-C0257：反馈中「会员在邮件回复“先不看了”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0266","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0266","basis":"F-D0128-C0266：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0276","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0276","basis":"F-D0128-C0276：该条证据「双方已成交，成交凭证已回填」已越过采纳阶段进入撮合，判定 3 级。"}
+{"demand_pid":"D0128","candidate_pid":"C0285","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0128-C0285","basis":"F-D0128-C0285：反馈中「经理复核后驳回 C0285，备注“赛道不符”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0046","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0046","basis":"F-D0129-C0046：会员给出「会员在微信沟通回复“稍后了解”，要求保留候选在跨境贸易、私域增长上的案例与渠道代理、联合营销资源的资料」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0047","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0047","basis":"F-D0129-C0047：「经理采纳并加入推荐清单，尚未发出对接邀请」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0068","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0068","basis":"F-D0129-C0068：该条只有会员的「会员在微信沟通回复“稍后了解”，要求保留候选近期的活跃度与历史对接成功率的资料」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0129","candidate_pid":"C0075","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0075","basis":"F-D0129-C0075：该条只有会员的「会员表示愿意进一步了解，经理已转交资料，尚未提交复核结论」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0129","candidate_pid":"C0076","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0076","basis":"F-D0129-C0076：证据载明「双方已成交，成交凭证已回填」，该配对已进入撮合/产生成交记录，按规范记 3 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0078","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0078","basis":"F-D0129-C0078：该反馈以「会员在微信沟通表示“可以安排一次沟通”，并询问需求卡的品牌营销、供应链金融方向与候选的渠道代理、供应链采购方式」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0111","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0111","basis":"F-D0129-C0111：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0117","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0117","basis":"F-D0129-C0117：「经理采纳并加入推荐清单，尚未发出对接邀请」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0136","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0136","basis":"F-D0129-C0136：证据显示「会员要求关闭该推荐」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0142","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0142","basis":"F-D0129-C0142：该条反馈以「会员在站内信直接拒绝进一步沟通」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0129","candidate_pid":"C0148","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0148","basis":"F-D0129-C0148：经理仅口头同意推荐，系统未登记采纳；会员侧只有“稍后了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0129","candidate_pid":"C0164","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0164","basis":"F-D0129-C0164：「经理复核后采纳 C0164，加入推荐清单」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0179","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0179","basis":"F-D0129-C0179：证据记录「经理采纳后双方进入撮合流程，首次会议尚未排期」，撮合登记/成交凭证已发生，故判 3 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0227","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0227","basis":"F-D0129-C0227：「会员查看候选的能源环保项目经验与数字化转型、SaaS 交付方向后留下“先保持联系”的意向」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0228","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0228","basis":"F-D0129-C0228：反馈中「会员在平台工单回复“没有合作意向”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0244","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0244","basis":"F-D0129-C0244：证据明确出现「运营在微信沟通回访，会员明确表示“暂不考虑”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0280","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0280","basis":"F-D0129-C0280：证据记录「会员回复“不需要此类服务”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0287","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0287","basis":"F-D0129-C0287：「经理复核后采纳 C0287」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0294","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0294","basis":"F-D0129-C0294：「会员对需求卡的会员运营、跨境贸易方向与候选的渠道代理、技术合作方式表示兴趣，要求补充案例」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0129","candidate_pid":"C0298","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0129-C0298","basis":"F-D0129-C0298：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0006","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0006","basis":"F-D0130-C0006：「会员要求关闭该推荐」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0011","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0011","basis":"F-D0130-C0011：证据明确出现「会员在线下拜访回复“目前不推进”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0040","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0040","basis":"F-D0130-C0040：经理仅口头同意推荐，系统未登记采纳；会员侧只有“稍后了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0130","candidate_pid":"C0054","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0054","basis":"F-D0130-C0054：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0060","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0060","basis":"F-D0130-C0060：证据明确出现「会员经理在邮件确认会员“没有合作意向”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0096","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0096","basis":"F-D0130-C0096：证据记录「会员在邮件回复“目前不推进”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0120","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0120","basis":"F-D0130-C0120：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0121","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0121","basis":"F-D0130-C0121：采纳动作已登记（「经理复核后采纳 C0121，推荐理由为候选近期的活跃度与历史对接成功率」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0143","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0143","basis":"F-D0130-C0143：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0144","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0144","basis":"F-D0130-C0144：证据只有「会员主动询问需求卡的会员运营、供应链金融方向与候选的联合营销、投资孵化方式的合作方式，表示愿意进一步沟通」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0150","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0150","basis":"F-D0130-C0150：「会员在微信沟通回复“先不看了”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0130","candidate_pid":"C0154","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0154","basis":"F-D0130-C0154：该条反馈以「会员在微信沟通直接拒绝进一步沟通」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0130","candidate_pid":"C0181","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0181","basis":"F-D0130-C0181：该反馈以「会员查看候选的能源环保背景与华中、西部覆盖后留下“先保持联系”的意向」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0200","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0200","basis":"F-D0130-C0200：证据明确出现「会员要求关闭该推荐」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0224","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0224","basis":"F-D0130-C0224：证据记录「会员在站内信点击“感兴趣”并留言“愿意进一步了解”」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0229","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0229","basis":"F-D0130-C0229：「经理复核后采纳 C0229，推荐理由为候选在绿色低碳、行业研究上的案例与渠道代理、联合营销资源」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0240","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0240","basis":"F-D0130-C0240：反馈中「会员经理在站内信确认会员“目前不推进”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0248","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0248","basis":"F-D0130-C0248：该条只有会员的「会员主动询问候选在华南、华北的落地案例与渠道代理、联合营销经验的合作方式，表示愿意进一步沟通」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0130","candidate_pid":"C0259","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0259","basis":"F-D0130-C0259：证据记录「会员主动询问需求卡的会员运营、数据治理方向与候选的渠道代理、技术合作方式的合作方式，表示愿意进一步沟通」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0130","candidate_pid":"C0306","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0130-C0306","basis":"F-D0130-C0306：证据记录「会员在线下拜访直接拒绝进一步沟通」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0001","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0001","basis":"F-D0131-C0001：反馈中「会员在平台工单回复“暂不考虑”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0061","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0061","basis":"F-D0131-C0061：该反馈以「会员回复“愿意进一步了解”，并要求经理转交候选的农业食品项目经验与数据治理、智能制造方向的资料」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0069","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0069","basis":"F-D0131-C0069：该条反馈以「经理复核后判定区域覆盖不足」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0131","candidate_pid":"C0083","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0083","basis":"F-D0131-C0083：证据记录「会员在线下拜访点击“感兴趣”并留言“可以安排一次沟通”」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0092","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0092","basis":"F-D0131-C0092：反馈中「会员回复“不感兴趣”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0102","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0102","basis":"F-D0131-C0102：「会员愿意推进，经理完成采纳登记并补充对接角色」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0121","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0121","basis":"F-D0131-C0121：「会员表示愿意合作，经理采纳并登记」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0145","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0145","basis":"F-D0131-C0145：该反馈以「会员回复“希望看到更多落地案例”，并要求经理转交候选在华东、西部的落地案例与联合营销、技术合作经验的资料」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0150","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0150","basis":"F-D0131-C0150：证据只有「会员在站内信回复“稍后了解”，要求保留候选在内容运营、行业研究上的案例与供应链采购、投资孵化资源的资料」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0159","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0159","basis":"F-D0131-C0159：「会员在微信沟通回复“先不看了”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0173","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0173","basis":"F-D0131-C0173：该反馈以「会员主动询问候选近期的活跃度与历史对接成功率的合作方式，表示愿意进一步沟通」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0193","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0193","basis":"F-D0131-C0193：证据记录「会员经理在电话回访确认会员“不感兴趣”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0212","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0212","basis":"F-D0131-C0212：该条只有会员的「会员在邮件表示“可以安排一次沟通”，并询问候选在数字化转型、数据治理上的案例与技术合作、投资孵化资源」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0131","candidate_pid":"C0213","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0213","basis":"F-D0131-C0213：证据只有「会员查看候选近期的活跃度与历史对接成功率后留下“先保持联系”的意向」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0229","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0229","basis":"F-D0131-C0229：该反馈以「会员查看候选近期的活跃度与历史对接成功率后留下“先保持联系”的意向」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0233","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0233","basis":"F-D0131-C0233：「会员在站内信直接拒绝进一步沟通」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0131","candidate_pid":"C0274","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0274","basis":"F-D0131-C0274：反馈中「会员查看需求卡的供应链金融、绿色低碳方向与候选的技术合作、供应链采购方式后表示“目前不推进”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0284","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0284","basis":"F-D0131-C0284：「经理复核后采纳 C0284，推荐理由为候选在华中、海外的落地案例与技术合作、供应链采购经验」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0292","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0292","basis":"F-D0131-C0292：「会员经理在邮件确认会员“暂不考虑”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0131","candidate_pid":"C0312","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0131-C0312","basis":"F-D0131-C0312：「会员在站内信表示“可以安排一次沟通”，并询问候选的汽车出行背景与华中、海外覆盖」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0027","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0027","basis":"F-D0132-C0027：「经理复核采纳并发出对接邀请，对方已接受」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0028","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0028","basis":"F-D0132-C0028：反馈中「经理复核后判定赛道不符」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0050","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0050","basis":"F-D0132-C0050：该条只有会员的「会员在站内信回复“稍后了解”，要求保留候选近期的活跃度与历史对接成功率的资料」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0132","candidate_pid":"C0126","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0126","basis":"F-D0132-C0126：采纳动作已登记（「经理采纳并加入推荐清单，尚未发出对接邀请」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0132","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0132","basis":"F-D0132-C0132：「经理复核后采纳 C0132，加入推荐清单」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0140","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0140","basis":"F-D0132-C0140：采纳动作已登记（「经理复核采纳并发出对接邀请，对方已接受」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0156","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0156","basis":"F-D0132-C0156：证据明确出现「会员要求关闭该推荐」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0170","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0170","basis":"F-D0132-C0170：证据明确出现「会员在电话回访直接拒绝进一步沟通」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0182","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0182","basis":"F-D0132-C0182：反馈中「会员要求关闭该推荐」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0219","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0219","basis":"F-D0132-C0219：证据明确出现「会员要求关闭该推荐」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0238","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0238","basis":"F-D0132-C0238：会员给出「会员主动询问候选在华北的落地案例与技术合作、投资孵化经验的合作方式，表示愿意进一步沟通」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0262","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0262","basis":"F-D0132-C0262：「经理复核采纳，安排后续对接」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0263","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0263","basis":"F-D0132-C0263：「运营在电话回访回访，会员明确表示“先不看了”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0269","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0269","basis":"F-D0132-C0269：会员回复“请转交资料”要求进一步了解，尚无正式采纳记录，记 1 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0286","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0286","basis":"F-D0132-C0286：「经理复核后采纳 C0286」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0297","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0297","basis":"F-D0132-C0297：证据记录「运营在邮件回访，会员明确表示“不感兴趣”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0304","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0304","basis":"F-D0132-C0304：「经理复核采纳，安排后续对接」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0314","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0314","basis":"F-D0132-C0314：证据显示「经理复核后判定预算与投入不匹配」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0132","candidate_pid":"C0316","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0316","basis":"F-D0132-C0316：「会员在站内信回复“目前不推进”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0132","candidate_pid":"C0322","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0132-C0322","basis":"F-D0132-C0322：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0133","candidate_pid":"C0002","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0002","basis":"F-D0133-C0002：证据记录「经理复核后判定赛道不符」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0028","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0028","basis":"F-D0133-C0028：会员回复“请转交资料”要求进一步了解，尚无正式采纳记录，记 1 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0062","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0062","basis":"F-D0133-C0062：经理仅口头同意推荐，系统未登记采纳；会员侧只有“稍后了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0133","candidate_pid":"C0097","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0097","basis":"F-D0133-C0097：反馈中「会员在平台工单直接拒绝进一步沟通」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0108","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0108","basis":"F-D0133-C0108：「会员在线下拜访回复“暂不考虑”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0120","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0120","basis":"F-D0133-C0120：证据只有「会员主动询问候选的企业服务项目经验与数字化转型、品牌营销方向的合作方式，表示愿意进一步沟通」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0122","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0122","basis":"F-D0133-C0122：该反馈以「会员查看候选在SaaS 交付、智能制造上的案例与渠道代理、投资孵化资源后留下“先保持联系”的意向」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0137","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0137","basis":"F-D0133-C0137：该条反馈以「会员在线下拜访回复“暂不考虑”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0133","candidate_pid":"C0153","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0153","basis":"F-D0133-C0153：采纳动作已登记（「经理复核后采纳 C0153，推荐理由为需求卡的绿色低碳、仓储物流方向与候选的技术合作、供应链采购方式」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0185","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0185","basis":"F-D0133-C0185：「经理复核后驳回 C0185，备注“区域覆盖不足”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0192","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0192","basis":"F-D0133-C0192：该反馈以「会员对候选近期的活跃度与历史对接成功率表示兴趣，要求补充案例」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0230","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0230","basis":"F-D0133-C0230：采纳动作已登记（「经理复核后采纳 C0230」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0279","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0279","basis":"F-D0133-C0279：会员给出「会员表示愿意进一步了解，经理已转交资料，尚未提交复核结论」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0282","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0282","basis":"F-D0133-C0282：证据记录「运营在平台工单回访，会员明确表示“目前不推进”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0283","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0283","basis":"F-D0133-C0283：「会员在微信沟通直接拒绝进一步沟通」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0289","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0289","basis":"F-D0133-C0289：证据记录「会员要求关闭该推荐」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0300","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0300","basis":"F-D0133-C0300：采纳动作已登记（「会员认可候选，经理完成采纳登记」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0323","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0323","basis":"F-D0133-C0323：证据明确出现「会员在站内信直接拒绝进一步沟通」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0342","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0342","basis":"F-D0133-C0342：反馈中「经理复核后判定预算与投入不匹配」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0133","candidate_pid":"C0348","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0133-C0348","basis":"F-D0133-C0348：证据显示「会员在微信沟通回复“目前不推进”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0016","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0016","basis":"F-D0134-C0016：会员给出「会员在线下拜访表示“可以安排一次沟通”，并询问候选近期的活跃度与历史对接成功率」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0024","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0024","basis":"F-D0134-C0024：该条只有会员的「会员主动询问候选的金融服务项目经验与跨境贸易、私域增长方向的合作方式，表示愿意进一步沟通」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0134","candidate_pid":"C0052","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0052","basis":"F-D0134-C0052：「会员经理在电话回访确认会员“先不看了”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0134","candidate_pid":"C0108","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0108","basis":"F-D0134-C0108：「经理复核后未推进，备注“预算与投入不匹配”，会员未再回复」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0134","candidate_pid":"C0122","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0122","basis":"F-D0134-C0122：「会员经理在邮件确认会员“不需要此类服务”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0134","candidate_pid":"C0129","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0129","basis":"F-D0134-C0129：会员回复“请转交资料”要求进一步了解，尚无正式采纳记录，记 1 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0156","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0156","basis":"F-D0134-C0156：采纳动作已登记（「经理复核采纳并发出对接邀请，对方已接受」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0159","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0159","basis":"F-D0134-C0159：证据记录「会员回复“先不看了”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0178","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0178","basis":"F-D0134-C0178：该条只有会员的「会员主动询问需求卡的数字化转型、数据治理方向与候选的技术合作、投资孵化方式的合作方式，表示愿意进一步沟通」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0134","candidate_pid":"C0189","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0189","basis":"F-D0134-C0189：该条反馈以「会员要求关闭该推荐」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0134","candidate_pid":"C0192","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0192","basis":"F-D0134-C0192：「会员要求关闭该推荐」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0134","candidate_pid":"C0221","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0221","basis":"F-D0134-C0221：证据明确出现「会员经理在邮件确认会员“暂不考虑”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0222","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0222","basis":"F-D0134-C0222：「会员对需求卡的数字化转型、内容运营方向与候选的渠道代理、投资孵化方式表示兴趣，要求补充案例」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0261","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0261","basis":"F-D0134-C0261：采纳动作已登记（「经理复核后采纳 C0261，推荐理由为候选在品牌营销、内容运营上的案例与技术合作、供应链采购资源」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0266","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0266","basis":"F-D0134-C0266：该条反馈以「运营在线下拜访回访，会员明确表示“先不看了”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0134","candidate_pid":"C0300","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0300","basis":"F-D0134-C0300：该配对已有采纳登记（「经理复核采纳并发出对接邀请，对方已接受」），未产生撮合或成交，按 2 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0311","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0311","basis":"F-D0134-C0311：「会员在邮件回复“不需要此类服务”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0134","candidate_pid":"C0328","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0328","basis":"F-D0134-C0328：「运营在电话回访回访，会员明确表示“没有合作意向”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0340","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0340","basis":"F-D0134-C0340：证据只有「会员查看候选近期的活跃度与历史对接成功率后留下“先保持联系”的意向」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0134","candidate_pid":"C0377","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0134-C0377","basis":"F-D0134-C0377：该反馈以「会员主动询问候选在华东、华北的落地案例与渠道代理、联合营销经验的合作方式，表示愿意进一步沟通」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0038","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0038","basis":"F-D0135-C0038：证据明确出现「会员查看候选在绿色低碳、联合活动上的案例与技术合作、供应链采购资源后表示“没有合作意向”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0061","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0061","basis":"F-D0135-C0061：该配对已有采纳登记（「经理复核采纳，安排后续对接」），未产生撮合或成交，按 2 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0111","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0111","basis":"F-D0135-C0111：反馈记录「经理复核后采纳 C0111，推荐理由为候选的农业食品项目经验与会员运营、数据治理方向」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0130","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0130","basis":"F-D0135-C0130：「会员在线下拜访回复“稍后了解”，要求保留候选在华南、海外的落地案例与渠道代理、技术合作经验的资料」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0159","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0159","basis":"F-D0135-C0159：「会员查看需求卡的会员运营、绿色低碳方向与候选的技术合作、供应链采购方式后表示“不感兴趣”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0168","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0168","basis":"F-D0135-C0168：「会员对候选近期的活跃度与历史对接成功率表示兴趣，要求补充案例」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0189","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0189","basis":"F-D0135-C0189：「会员对候选的汽车出行项目经验与数据治理、供应链金融方向表示兴趣，要求补充案例」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0191","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0191","basis":"F-D0135-C0191：「双方进入撮合并完成首轮洽谈」显示双方已进入撮合流程，按撮合即 3 级处理。"}
+{"demand_pid":"D0135","candidate_pid":"C0207","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0207","basis":"F-D0135-C0207：证据记录「经理复核后判定赛道不符」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0241","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0241","basis":"F-D0135-C0241：证据只有「会员回复“先保持联系”，并要求经理转交候选在数字化转型、SaaS 交付上的案例与技术合作、投资孵化资源的资料」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0244","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0244","basis":"F-D0135-C0244：反馈记录「经理复核后采纳 C0244，加入推荐清单」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0245","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0245","basis":"F-D0135-C0245：证据显示「会员要求关闭该推荐」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0260","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0260","basis":"F-D0135-C0260：会员给出「会员在站内信点击“感兴趣”并留言“希望看到更多落地案例”」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0263","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0263","basis":"F-D0135-C0263：证据记录「会员查看需求卡的数字化转型、供应链金融方向与候选的技术合作、投资孵化方式后表示“不需要此类服务”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0268","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0268","basis":"F-D0135-C0268：「会员经理在微信沟通确认会员“先不看了”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0135","candidate_pid":"C0294","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0294","basis":"F-D0135-C0294：证据显示「经理复核后驳回 C0294，备注“预算与投入不匹配”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0302","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0302","basis":"F-D0135-C0302：会员给出「会员对候选在品牌营销、会员运营上的案例与联合营销、投资孵化资源表示兴趣，要求补充案例」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0309","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0309","basis":"F-D0135-C0309：反馈中「会员查看候选的医疗健康背景与华东覆盖后表示“不需要此类服务”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0135","candidate_pid":"C0314","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0314","basis":"F-D0135-C0314：该条反馈以「会员经理在平台工单确认会员“不需要此类服务”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0135","candidate_pid":"C0326","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0135-C0326","basis":"F-D0135-C0326：证据记录「运营在平台工单回访，会员明确表示“不需要此类服务”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0031","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0031","basis":"F-D0136-C0031：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0136","candidate_pid":"C0038","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0038","basis":"F-D0136-C0038：证据记录「会员经理在线下拜访确认会员“不感兴趣”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0082","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0082","basis":"F-D0136-C0082：该条反馈以「会员在微信沟通回复“不需要此类服务”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0136","candidate_pid":"C0090","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0090","basis":"F-D0136-C0090：「会员愿意推进，经理完成采纳登记并补充对接角色」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0091","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0091","basis":"F-D0136-C0091：反馈中「经理复核后未推进，备注“预算与投入不匹配”，会员未再回复」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0118","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0118","basis":"F-D0136-C0118：证据显示「会员回复“先不看了”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0127","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0127","basis":"F-D0136-C0127：该条只有会员的「会员在邮件表示“可以安排一次沟通”，并询问需求卡的品牌营销、人才培训方向与候选的渠道代理、技术合作方式」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0136","candidate_pid":"C0130","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0130","basis":"F-D0136-C0130：该配对已有采纳登记（「经理采纳并加入推荐清单，尚未发出对接邀请」），未产生撮合或成交，按 2 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0144","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0144","basis":"F-D0136-C0144：「会员要求关闭该推荐」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0199","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0199","basis":"F-D0136-C0199：「会员对候选在华东、西部的落地案例与渠道代理、投资孵化经验表示兴趣，要求补充案例」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0213","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0213","basis":"F-D0136-C0213：「经理采纳并加入推荐清单，尚未发出对接邀请」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0231","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0231","basis":"F-D0136-C0231：会员给出「会员对候选的金融服务项目经验与数据治理、渠道管理方向表示兴趣，要求补充案例」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0261","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0261","basis":"F-D0136-C0261：证据显示「经理复核采纳并发出对接邀请，对方尚未回复」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0288","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0288","basis":"F-D0136-C0288：该条只有会员的「会员对候选的企业服务项目经验与行业研究、人才培训方向表示兴趣，要求补充案例」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0136","candidate_pid":"C0296","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0296","basis":"F-D0136-C0296：证据只有「会员表示愿意进一步了解，经理已转交资料，尚未提交复核结论」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0301","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0301","basis":"F-D0136-C0301：反馈中「经理复核后判定赛道不符」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0304","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0304","basis":"F-D0136-C0304：证据记录「会员在邮件回复“没有合作意向”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0343","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0343","basis":"F-D0136-C0343：会员回复“请转交资料”要求进一步了解，尚无正式采纳记录，记 1 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0345","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0345","basis":"F-D0136-C0345：证据载明「候选已进入撮合流程，双方安排实地对接」，该配对已进入撮合/产生成交记录，按规范记 3 级。"}
+{"demand_pid":"D0136","candidate_pid":"C0351","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0136-C0351","basis":"F-D0136-C0351：该条只有会员的「会员对候选近期的活跃度与历史对接成功率表示兴趣，要求补充案例」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0137","candidate_pid":"C0047","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0047","basis":"F-D0137-C0047：「会员主动询问候选在数据治理、产品共创上的案例与联合营销、技术合作资源的合作方式，表示愿意进一步沟通」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0069","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0069","basis":"F-D0137-C0069：反馈中「会员回复“没有合作意向”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0072","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0072","basis":"F-D0137-C0072：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0137","candidate_pid":"C0075","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0075","basis":"F-D0137-C0075：证据显示「会员在站内信回复“不感兴趣”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0084","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0084","basis":"F-D0137-C0084：「经理复核后采纳 C0084，推荐理由为候选的文化教育项目经验与跨境贸易、人才培训方向」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0096","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0096","basis":"F-D0137-C0096：证据显示「会员要求关闭该推荐」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0138","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0138","basis":"F-D0137-C0138：「经理采纳并加入推荐清单，尚未发出对接邀请」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0176","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0176","basis":"F-D0137-C0176：证据载明「经理采纳后双方进入撮合，首次会议已完成」，该配对已进入撮合/产生成交记录，按规范记 3 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0186","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0186","basis":"F-D0137-C0186：证据记录「会员对候选近期的活跃度与历史对接成功率表示兴趣，要求补充案例」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0191","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0191","basis":"F-D0137-C0191：证据记录「运营在平台工单回访，会员明确表示“先不看了”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0203","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0203","basis":"F-D0137-C0203：「会员要求关闭该推荐」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0137","candidate_pid":"C0206","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0206","basis":"F-D0137-C0206：「运营在邮件回访，会员明确表示“目前不推进”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0227","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0227","basis":"F-D0137-C0227：该反馈以「会员对需求卡的数字化转型、SaaS 交付方向与候选的渠道代理、联合营销方式表示兴趣，要求补充案例」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0239","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0239","basis":"F-D0137-C0239：证据载明「经理采纳后，双方已进入撮合流程」，该配对已进入撮合/产生成交记录，按规范记 3 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0249","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0249","basis":"F-D0137-C0249：该条反馈以「会员查看候选的能源环保项目经验与品牌营销、绿色低碳方向后表示“目前不推进”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0137","candidate_pid":"C0265","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0265","basis":"F-D0137-C0265：反馈中「经理复核后驳回 C0265，备注“阶段目标不一致”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0280","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0280","basis":"F-D0137-C0280：「经理复核后判定赛道不符」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0137","candidate_pid":"C0289","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0289","basis":"F-D0137-C0289：证据记录「运营在邮件回访，会员明确表示“不感兴趣”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0137","candidate_pid":"C0303","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0303","basis":"F-D0137-C0303：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0137","candidate_pid":"C0305","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0137-C0305","basis":"F-D0137-C0305：反馈记录「经理复核后采纳 C0305」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0003","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0003","basis":"F-D0138-C0003：该条证据「候选进入撮合流程，双方约定后续对接」已越过采纳阶段进入撮合，判定 3 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0008","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0008","basis":"F-D0138-C0008：证据记录「会员在微信沟通直接拒绝进一步沟通」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0024","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0024","basis":"F-D0138-C0024：该条反馈以「经理复核后判定预算与投入不匹配」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0138","candidate_pid":"C0036","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0036","basis":"F-D0138-C0036：「会员表示愿意合作，经理采纳并登记」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0040","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0040","basis":"F-D0138-C0040：反馈中「经理复核后判定区域覆盖不足」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0047","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0047","basis":"F-D0138-C0047：会员给出「会员对需求卡的数据治理、产品共创方向与候选的联合营销、技术合作方式表示兴趣，要求补充案例」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0059","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0059","basis":"F-D0138-C0059：该条反馈以「运营在电话回访回访，会员明确表示“不感兴趣”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0138","candidate_pid":"C0084","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0084","basis":"F-D0138-C0084：证据只有「会员在邮件表示“可以安排一次沟通”，并询问候选近期的活跃度与历史对接成功率」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0134","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0134","basis":"F-D0138-C0134：「经理复核后采纳 C0134」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0155","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0155","basis":"F-D0138-C0155：「经理复核后采纳 C0155，加入推荐清单」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0156","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0156","basis":"F-D0138-C0156：「会员查看候选的能源环保项目经验与私域增长、出海服务方向后表示“不需要此类服务”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0162","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0162","basis":"F-D0138-C0162：「会员主动询问候选在会员运营、合规咨询上的案例与技术合作、供应链采购资源的合作方式，表示愿意进一步沟通」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0186","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0186","basis":"F-D0138-C0186：「经理复核后采纳 C0186」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0205","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0205","basis":"F-D0138-C0205：该配对已有采纳登记（「经理采纳并加入推荐清单，尚未发出对接邀请」），未产生撮合或成交，按 2 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0213","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0213","basis":"F-D0138-C0213：该条反馈以「会员在微信沟通直接拒绝进一步沟通」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0138","candidate_pid":"C0253","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0253","basis":"F-D0138-C0253：证据记录「会员经理在平台工单确认会员“先不看了”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0262","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0262","basis":"F-D0138-C0262：证据记录「会员主动询问候选近期的活跃度与历史对接成功率的合作方式，表示愿意进一步沟通」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0283","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0283","basis":"F-D0138-C0283：证据记录「会员回复“希望看到更多落地案例”，并要求经理转交候选的消费零售背景与华东、华南覆盖的资料」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0292","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0292","basis":"F-D0138-C0292：反馈中「会员经理在微信沟通确认会员“不感兴趣”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0138","candidate_pid":"C0312","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0138-C0312","basis":"F-D0138-C0312：「经理采纳并加入推荐清单，尚未发出对接邀请」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0005","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0005","basis":"F-D0139-C0005：「经理复核后未推进，备注“预算与投入不匹配”，会员未再回复」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0033","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0033","basis":"F-D0139-C0033：「会员查看候选在品牌营销、合规咨询上的案例与联合营销、技术合作资源后表示“先不看了”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0059","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0059","basis":"F-D0139-C0059：证据显示「经理复核后采纳 C0059，加入推荐清单」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0077","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0077","basis":"F-D0139-C0077：「会员对候选在绿色低碳、产品共创上的案例与联合营销、投资孵化资源表示兴趣，要求补充案例」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0135","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0135","basis":"F-D0139-C0135：「双方已进入撮合，对接人已交换，会议时间待定」显示双方已进入撮合流程，按撮合即 3 级处理。"}
+{"demand_pid":"D0139","candidate_pid":"C0136","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0136","basis":"F-D0139-C0136：证据明确出现「会员回复“暂不考虑”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0145","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0145","basis":"F-D0139-C0145：「会员查看候选在数字化转型、SaaS 交付上的案例与联合营销、技术合作资源后表示“先不看了”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0146","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0146","basis":"F-D0139-C0146：该条反馈以「会员在微信沟通回复“不需要此类服务”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0139","candidate_pid":"C0175","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0175","basis":"F-D0139-C0175：证据显示「会员要求关闭该推荐」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0180","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0180","basis":"F-D0139-C0180：该配对已有采纳登记（「会员愿意推进，经理完成采纳登记并补充对接角色」），未产生撮合或成交，按 2 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0194","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0194","basis":"F-D0139-C0194：「会员在邮件回复“暂不考虑”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0213","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0213","basis":"F-D0139-C0213：证据明确出现「运营在线下拜访回访，会员明确表示“不需要此类服务”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0223","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0223","basis":"F-D0139-C0223：该条反馈以「会员经理在微信沟通确认会员“不感兴趣”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0139","candidate_pid":"C0224","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0224","basis":"F-D0139-C0224：证据显示「会员经理在微信沟通确认会员“不感兴趣”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0226","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0226","basis":"F-D0139-C0226：「会员表示愿意合作，经理采纳并登记」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0235","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0235","basis":"F-D0139-C0235：证据记录「会员在线下拜访直接拒绝进一步沟通」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0238","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0238","basis":"F-D0139-C0238：「会员表示愿意合作，经理采纳并登记」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0277","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0277","basis":"F-D0139-C0277：证据记录「运营在平台工单回访，会员明确表示“不感兴趣”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0139","candidate_pid":"C0328","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0328","basis":"F-D0139-C0328：该条反馈以「会员在线下拜访直接拒绝进一步沟通」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0139","candidate_pid":"C0337","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0139-C0337","basis":"F-D0139-C0337：反馈中「经理复核后判定预算与投入不匹配」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0001","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0001","basis":"F-D0140-C0001：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0140","candidate_pid":"C0007","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0007","basis":"F-D0140-C0007：证据记录「会员回复“稍后了解”，并要求经理转交候选在华中、海外的落地案例与渠道代理、联合营销经验的资料」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0028","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0028","basis":"F-D0140-C0028：证据记录「会员对候选在华东、华北的落地案例与技术合作、供应链采购经验表示兴趣，要求补充案例」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0042","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0042","basis":"F-D0140-C0042：反馈记录「经理复核后采纳 C0042，推荐理由为候选在品牌营销、数据治理上的案例与联合营销、投资孵化资源」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0059","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0059","basis":"F-D0140-C0059：「经理复核后采纳 C0059」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0102","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0102","basis":"F-D0140-C0102：证据只有「会员主动询问候选在品牌营销、数据治理上的案例与渠道代理、技术合作资源的合作方式，表示愿意进一步沟通」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0110","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0110","basis":"F-D0140-C0110：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0140","candidate_pid":"C0114","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0114","basis":"F-D0140-C0114：证据记录「双方已成交，成交凭证已回填」，撮合登记/成交凭证已发生，故判 3 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0119","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0119","basis":"F-D0140-C0119：反馈记录「经理复核采纳，安排后续对接」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0127","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0127","basis":"F-D0140-C0127：证据显示「会员在站内信直接拒绝进一步沟通」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0154","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0154","basis":"F-D0140-C0154：反馈记录「会员表示愿意合作，经理采纳并登记」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0156","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0156","basis":"F-D0140-C0156：反馈中「会员在站内信直接拒绝进一步沟通」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0189","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0189","basis":"F-D0140-C0189：该条反馈以「运营在平台工单回访，会员明确表示“暂不考虑”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0140","candidate_pid":"C0196","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0196","basis":"F-D0140-C0196：该条反馈以「会员在微信沟通直接拒绝进一步沟通」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0140","candidate_pid":"C0227","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0227","basis":"F-D0140-C0227：「运营在平台工单回访，会员明确表示“暂不考虑”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0140","candidate_pid":"C0233","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0233","basis":"F-D0140-C0233：会员给出「会员主动询问需求卡的内容运营、人才培训方向与候选的供应链采购、投资孵化方式的合作方式，表示愿意进一步沟通」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0241","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0241","basis":"F-D0140-C0241：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0140","candidate_pid":"C0244","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0244","basis":"F-D0140-C0244：「经理复核后驳回 C0244，备注“合作方式无法匹配”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0264","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0264","basis":"F-D0140-C0264：「会员愿意推进，经理完成采纳登记并补充对接角色」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0140","candidate_pid":"C0271","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0140-C0271","basis":"F-D0140-C0271：「会员主动询问候选在供应链金融、内容运营上的案例与渠道代理、投资孵化资源的合作方式，表示愿意进一步沟通」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0005","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0005","basis":"F-D0141-C0005：该配对已有采纳登记（「会员愿意推进，经理完成采纳登记并补充对接角色」），未产生撮合或成交，按 2 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0048","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0048","basis":"F-D0141-C0048：证据记录「会员在线下拜访点击“感兴趣”并留言“愿意进一步了解”」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0050","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0050","basis":"F-D0141-C0050：反馈中「经理复核后驳回 C0050，备注“阶段目标不一致”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0065","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0065","basis":"F-D0141-C0065：「会员要求关闭该推荐」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0141","candidate_pid":"C0071","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0071","basis":"F-D0141-C0071：采纳动作已登记（「经理复核后采纳 C0071，推荐理由为候选近期的活跃度与历史对接成功率」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0104","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0104","basis":"F-D0141-C0104：证据记录「会员在邮件点击“感兴趣”并留言“先保持联系”」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0113","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0113","basis":"F-D0141-C0113：会员给出「会员查看候选在华东、华北的落地案例与供应链采购、投资孵化经验后留下“先保持联系”的意向」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0123","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0123","basis":"F-D0141-C0123：证据记录「会员查看候选在西部的落地案例与联合营销、投资孵化经验后表示“没有合作意向”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0132","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0132","basis":"F-D0141-C0132：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0141","candidate_pid":"C0140","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0140","basis":"F-D0141-C0140：「会员表示愿意进一步了解，经理已转交资料，尚未提交复核结论」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0159","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0159","basis":"F-D0141-C0159：反馈显示「候选进入撮合流程，双方约定后续对接」，进入撮合即记 3 级，签约或成交与否不降级。"}
+{"demand_pid":"D0141","candidate_pid":"C0193","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0193","basis":"F-D0141-C0193：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0195","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0195","basis":"F-D0141-C0195：该条反馈以「经理复核后驳回 C0195，备注“区域覆盖不足”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0141","candidate_pid":"C0224","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0224","basis":"F-D0141-C0224：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0230","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0230","basis":"F-D0141-C0230：该条反馈以「会员查看候选在华中的落地案例与渠道代理、投资孵化经验后表示“不感兴趣”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0141","candidate_pid":"C0252","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0252","basis":"F-D0141-C0252：证据显示「经理复核后驳回 C0252，备注“阶段目标不一致”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0279","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0279","basis":"F-D0141-C0279：反馈记录「会员认可候选，经理完成采纳登记」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0294","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0294","basis":"F-D0141-C0294：证据显示「会员查看需求卡的会员运营、跨境贸易方向与候选的渠道代理、技术合作方式后表示“目前不推进”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0141","candidate_pid":"C0321","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0321","basis":"F-D0141-C0321：该条反馈以「经理复核后驳回 C0321，备注“赛道不符”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0141","candidate_pid":"C0322","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0141-C0322","basis":"F-D0141-C0322：「会员回复“稍后了解”，并要求经理转交需求卡的数字化转型、数据治理方向与候选的联合营销、技术合作方式的资料」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0040","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0040","basis":"F-D0142-C0040：该条只有会员的「会员查看需求卡的内容运营、私域增长方向与候选的技术合作、投资孵化方式后留下“先保持联系”的意向」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0142","candidate_pid":"C0043","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0043","basis":"F-D0142-C0043：该反馈以「会员在电话回访表示“可以安排一次沟通”，并询问候选在会员运营、私域增长上的案例与渠道代理、投资孵化资源」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0045","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0045","basis":"F-D0142-C0045：会员回复“请转交资料”要求进一步了解，尚无正式采纳记录，记 1 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0047","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0047","basis":"F-D0142-C0047：该条只有会员的「会员回复“希望看到更多落地案例”，并要求经理转交候选在数据治理、产品共创上的案例与联合营销、技术合作资源的资料」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0142","candidate_pid":"C0061","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0061","basis":"F-D0142-C0061：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0084","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0084","basis":"F-D0142-C0084：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0088","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0088","basis":"F-D0142-C0088：反馈中「会员在邮件回复“目前不推进”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0095","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0095","basis":"F-D0142-C0095：采纳动作已登记（「经理复核采纳并发出对接邀请，对方已接受」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0104","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0104","basis":"F-D0142-C0104：证据显示「经理复核后采纳 C0104，推荐理由为候选近期的活跃度与历史对接成功率」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0115","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0115","basis":"F-D0142-C0115：「经理采纳并加入推荐清单，尚未发出对接邀请」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0122","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0122","basis":"F-D0142-C0122：「会员愿意推进，经理完成采纳登记并补充对接角色」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0178","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0178","basis":"F-D0142-C0178：「会员查看候选的物流供应链背景与华中、海外覆盖后留下“先保持联系”的意向」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0183","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0183","basis":"F-D0142-C0183：该反馈以「会员在邮件点击“感兴趣”并留言“可以安排一次沟通”」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0185","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0185","basis":"F-D0142-C0185：证据显示「经理复核后驳回 C0185，备注“合作方式无法匹配”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0210","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0210","basis":"F-D0142-C0210：「经理复核后采纳 C0210，加入推荐清单」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0216","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0216","basis":"F-D0142-C0216：证据只有「会员在微信沟通回复“稍后了解”，要求保留候选近期的活跃度与历史对接成功率的资料」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0222","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0222","basis":"F-D0142-C0222：「会员查看候选的能源环保背景与华东覆盖后表示“不感兴趣”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0142","candidate_pid":"C0236","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0236","basis":"F-D0142-C0236：「会员在线下拜访回复“目前不推进”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0142","candidate_pid":"C0237","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0237","basis":"F-D0142-C0237：证据显示「经理复核后采纳 C0237，推荐理由为候选的农业食品项目经验与绿色低碳、私域增长方向」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0142","candidate_pid":"C0247","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0142-C0247","basis":"F-D0142-C0247：证据记录「会员对候选的消费零售项目经验与数字化转型、数据治理方向表示兴趣，要求补充案例」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0018","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0018","basis":"F-D0143-C0018：「会员查看需求卡的会员运营、跨境贸易方向与候选的渠道代理、供应链采购方式后表示“不感兴趣”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0143","candidate_pid":"C0019","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0019","basis":"F-D0143-C0019：会员回复“请转交资料”要求进一步了解，尚无正式采纳记录，记 1 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0021","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0021","basis":"F-D0143-C0021：「会员在电话回访回复“暂不考虑”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0066","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0066","basis":"F-D0143-C0066：反馈中「会员要求关闭该推荐」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0067","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0067","basis":"F-D0143-C0067：「会员在站内信直接拒绝进一步沟通」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0143","candidate_pid":"C0102","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0102","basis":"F-D0143-C0102：「双方已完成撮合登记并召开首次会议」显示双方已进入撮合流程，按撮合即 3 级处理。"}
+{"demand_pid":"D0143","candidate_pid":"C0104","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0104","basis":"F-D0143-C0104：证据记录「经理复核后未推进，备注“预算与投入不匹配”，会员未再回复」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0108","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0108","basis":"F-D0143-C0108：会员给出「会员回复“先保持联系”，并要求经理转交候选在数字化转型、渠道管理上的案例与渠道代理、供应链采购资源的资料」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0111","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0111","basis":"F-D0143-C0111：「会员对候选在华北、海外的落地案例与技术合作、投资孵化经验表示兴趣，要求补充案例」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0112","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0112","basis":"F-D0143-C0112：该反馈以「会员对候选近期的活跃度与历史对接成功率表示兴趣，要求补充案例」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0134","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0134","basis":"F-D0143-C0134：该条反馈以「会员在电话回访直接拒绝进一步沟通」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0143","candidate_pid":"C0199","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0199","basis":"F-D0143-C0199：证据记录「经理采纳后双方进入撮合，首次会议已完成」，撮合登记/成交凭证已发生，故判 3 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0269","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0269","basis":"F-D0143-C0269：采纳动作已登记（「经理采纳并加入推荐清单，尚未发出对接邀请」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0285","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0285","basis":"F-D0143-C0285：经理仅口头同意推荐，系统未登记采纳；会员侧只有“稍后了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0143","candidate_pid":"C0288","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0288","basis":"F-D0143-C0288：该条反馈以「会员在线下拜访回复“不感兴趣”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0143","candidate_pid":"C0292","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0292","basis":"F-D0143-C0292：证据明确出现「经理复核后判定区域覆盖不足」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0312","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0312","basis":"F-D0143-C0312：「会员经理在站内信确认会员“暂不考虑”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0143","candidate_pid":"C0326","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0326","basis":"F-D0143-C0326：「会员查看候选近期的活跃度与历史对接成功率后表示“不需要此类服务”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0143","candidate_pid":"C0335","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0335","basis":"F-D0143-C0335：证据记录「会员在微信沟通回复“不需要此类服务”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0143","candidate_pid":"C0361","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0143-C0361","basis":"F-D0143-C0361：该条只有会员的「会员在邮件点击“感兴趣”并留言“愿意进一步了解”」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0144","candidate_pid":"C0013","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0013","basis":"F-D0144-C0013：该反馈以「会员在邮件回复“稍后了解”，要求保留候选在华中的落地案例与供应链采购、投资孵化经验的资料」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0019","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0019","basis":"F-D0144-C0019：证据记录「会员在电话回访直接拒绝进一步沟通」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0052","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0052","basis":"F-D0144-C0052：该条只有会员的「会员主动询问候选的汽车出行项目经验与会员运营、跨境贸易方向的合作方式，表示愿意进一步沟通」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0144","candidate_pid":"C0058","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0058","basis":"F-D0144-C0058：反馈中「会员查看候选在华北、西部的落地案例与渠道代理、供应链采购经验后表示“不需要此类服务”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0060","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0060","basis":"F-D0144-C0060：证据显示「经理采纳并加入推荐清单，尚未发出对接邀请」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0063","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0063","basis":"F-D0144-C0063：证据记录「会员在线下拜访回复“稍后了解”，要求保留需求卡的品牌营销、会员运营方向与候选的联合营销、技术合作方式的资料」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0108","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0108","basis":"F-D0144-C0108：「经理采纳后，双方已进入撮合流程」显示双方已进入撮合流程，按撮合即 3 级处理。"}
+{"demand_pid":"D0144","candidate_pid":"C0110","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0110","basis":"F-D0144-C0110：「会员主动询问候选近期的活跃度与历史对接成功率的合作方式，表示愿意进一步沟通」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0121","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0121","basis":"F-D0144-C0121：反馈中「经理复核后未推进，备注“预算与投入不匹配”，会员未再回复」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0123","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0123","basis":"F-D0144-C0123：证据明确出现「会员要求关闭该推荐」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0135","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0135","basis":"F-D0144-C0135：会员给出「会员对候选在华东、海外的落地案例与供应链采购、投资孵化经验表示兴趣，要求补充案例」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0154","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0154","basis":"F-D0144-C0154：证据记录「会员对候选在品牌营销、会员运营上的案例与供应链采购、投资孵化资源表示兴趣，要求补充案例」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0194","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0194","basis":"F-D0144-C0194：「会员表示愿意合作，经理采纳并登记」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0205","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0205","basis":"F-D0144-C0205：采纳动作已登记（「经理复核后采纳 C0205，加入推荐清单」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0213","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0213","basis":"F-D0144-C0213：「会员查看候选的能源环保项目经验与数字化转型、行业研究方向后表示“不需要此类服务”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0144","candidate_pid":"C0214","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0214","basis":"F-D0144-C0214：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0144","candidate_pid":"C0224","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0224","basis":"F-D0144-C0224：证据中会员称“暂不考虑”，经理仅记“暂缓”并将候选留在观察名单，无驳回或关闭，按待定记 1 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0252","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0252","basis":"F-D0144-C0252：该条反馈以「经理复核后判定预算与投入不匹配」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0144","candidate_pid":"C0259","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0259","basis":"F-D0144-C0259：反馈记录「经理采纳并加入推荐清单，尚未发出对接邀请」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0144","candidate_pid":"C0263","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0144-C0263","basis":"F-D0144-C0263：证据显示「经理复核采纳并发出对接邀请，对方尚未回复」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0002","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0002","basis":"F-D0145-C0002：该条只有会员的「会员在微信沟通点击“感兴趣”并留言“希望看到更多落地案例”」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0145","candidate_pid":"C0012","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0012","basis":"F-D0145-C0012：该反馈以「会员在电话回访点击“感兴趣”并留言“愿意进一步了解”」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0017","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0017","basis":"F-D0145-C0017：证据显示「经理复核采纳，安排后续对接」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0060","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0060","basis":"F-D0145-C0060：证据记录「会员在平台工单直接拒绝进一步沟通」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0063","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0063","basis":"F-D0145-C0063：证据显示「经理复核后驳回 C0063，备注“预算与投入不匹配”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0070","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0070","basis":"F-D0145-C0070：「会员在邮件表示“可以安排一次沟通”，并询问候选近期的活跃度与历史对接成功率」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0076","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0076","basis":"F-D0145-C0076：证据记录「会员主动询问候选在会员运营、绿色低碳上的案例与联合营销、技术合作资源的合作方式，表示愿意进一步沟通」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0087","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0087","basis":"F-D0145-C0087：证据明确出现「运营在邮件回访，会员明确表示“暂不考虑”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0089","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0089","basis":"F-D0145-C0089：该反馈以「会员表示愿意进一步了解，经理已转交资料，尚未提交复核结论」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0206","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0206","basis":"F-D0145-C0206：证据只有「会员查看候选的信息技术背景与华东、海外覆盖后留下“先保持联系”的意向」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0215","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0215","basis":"F-D0145-C0215：「经理复核后未推进，备注“预算与投入不匹配”，会员未再回复」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0219","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0219","basis":"F-D0145-C0219：「会员在邮件回复“先不看了”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0145","candidate_pid":"C0220","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0220","basis":"F-D0145-C0220：证据明确出现「会员在线下拜访直接拒绝进一步沟通」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0240","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0240","basis":"F-D0145-C0240：「经理复核采纳，安排后续对接」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0243","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0243","basis":"F-D0145-C0243：该配对已有采纳登记（「经理采纳并加入推荐清单，尚未发出对接邀请」），未产生撮合或成交，按 2 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0251","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0251","basis":"F-D0145-C0251：该条反馈以「运营在电话回访回访，会员明确表示“不需要此类服务”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0145","candidate_pid":"C0280","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0280","basis":"F-D0145-C0280：证据显示「会员要求关闭该推荐」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0291","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0291","basis":"F-D0145-C0291：证据记录「经理复核后判定区域覆盖不足」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0296","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0296","basis":"F-D0145-C0296：「经理采纳并加入推荐清单，尚未发出对接邀请」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0145","candidate_pid":"C0318","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0145-C0318","basis":"F-D0145-C0318：证据显示「会员表示愿意合作，经理采纳并登记」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0008","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0008","basis":"F-D0146-C0008：「运营在线下拜访回访，会员明确表示“目前不推进”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0146","candidate_pid":"C0022","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0022","basis":"F-D0146-C0022：「会员要求关闭该推荐」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0146","candidate_pid":"C0073","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0073","basis":"F-D0146-C0073：会员回复“请转交资料”要求进一步了解，尚无正式采纳记录，记 1 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0076","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0076","basis":"F-D0146-C0076：「经理复核后采纳 C0076，加入推荐清单」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0113","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0113","basis":"F-D0146-C0113：「会员查看候选近期的活跃度与历史对接成功率后表示“没有合作意向”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0146","candidate_pid":"C0124","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0124","basis":"F-D0146-C0124：反馈记录「会员认可候选，经理完成采纳登记」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0126","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0126","basis":"F-D0146-C0126：会员给出「会员主动询问候选在内容运营、私域增长上的案例与供应链采购、投资孵化资源的合作方式，表示愿意进一步沟通」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0154","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0154","basis":"F-D0146-C0154：采纳动作已登记（「会员认可候选，经理完成采纳登记」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0165","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0165","basis":"F-D0146-C0165：经理仅口头同意推荐，系统未登记采纳；会员侧只有“稍后了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0146","candidate_pid":"C0168","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0168","basis":"F-D0146-C0168：反馈中「会员要求关闭该推荐」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0190","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0190","basis":"F-D0146-C0190：「会员经理在平台工单确认会员“目前不推进”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0146","candidate_pid":"C0194","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0194","basis":"F-D0146-C0194：反馈记录「经理复核采纳，安排后续对接」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0205","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0205","basis":"F-D0146-C0205：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0146","candidate_pid":"C0234","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0234","basis":"F-D0146-C0234：证据记录「会员经理在微信沟通确认会员“目前不推进”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0236","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0236","basis":"F-D0146-C0236：该条反馈以「会员要求关闭该推荐」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0146","candidate_pid":"C0240","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0240","basis":"F-D0146-C0240：证据明确出现「会员在微信沟通直接拒绝进一步沟通」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0266","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0266","basis":"F-D0146-C0266：反馈中「运营在邮件回访，会员明确表示“暂不考虑”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0267","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0267","basis":"F-D0146-C0267：「会员认可候选，经理完成采纳登记」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0283","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0283","basis":"F-D0146-C0283：「经理复核后采纳 C0283，推荐理由为候选的消费零售背景与华东、华南覆盖」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0146","candidate_pid":"C0299","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0146-C0299","basis":"F-D0146-C0299：反馈记录「经理复核采纳并发出对接邀请，对方尚未回复」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0006","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0006","basis":"F-D0147-C0006：证据记录「会员要求关闭该推荐」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0014","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0014","basis":"F-D0147-C0014：「运营在邮件回访，会员明确表示“暂不考虑”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0078","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0078","basis":"F-D0147-C0078：反馈记录「经理复核后采纳 C0078」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0096","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0096","basis":"F-D0147-C0096：证据明确出现「会员回复“目前不推进”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0106","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0106","basis":"F-D0147-C0106：该条反馈以「经理复核后驳回 C0106，备注“合作方式无法匹配”」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0147","candidate_pid":"C0134","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0134","basis":"F-D0147-C0134：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0147","candidate_pid":"C0136","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0136","basis":"F-D0147-C0136：反馈中「会员要求关闭该推荐」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0174","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0174","basis":"F-D0147-C0174：证据记录「会员在电话回访直接拒绝进一步沟通」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0175","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0175","basis":"F-D0147-C0175：该反馈以「会员主动询问候选近期的活跃度与历史对接成功率的合作方式，表示愿意进一步沟通」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0182","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0182","basis":"F-D0147-C0182：该反馈以「会员回复“希望看到更多落地案例”，并要求经理转交候选在华中的落地案例与渠道代理、投资孵化经验的资料」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0213","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0213","basis":"F-D0147-C0213：会员给出「会员回复“愿意进一步了解”，并要求经理转交候选的能源环保背景与华南覆盖的资料」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0247","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0247","basis":"F-D0147-C0247：证据显示「会员回复“不需要此类服务”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0251","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0251","basis":"F-D0147-C0251：证据记录「会员在站内信回复“不需要此类服务”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0253","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0253","basis":"F-D0147-C0253：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0147","candidate_pid":"C0286","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0286","basis":"F-D0147-C0286：「经理复核后采纳 C0286，推荐理由为需求卡的数据治理、内容运营方向与候选的渠道代理、技术合作方式」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0296","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0296","basis":"F-D0147-C0296：「会员对候选在内容运营、产品共创上的案例与联合营销、技术合作资源表示兴趣，要求补充案例」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0302","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0302","basis":"F-D0147-C0302：反馈记录「会员愿意推进，经理完成采纳登记并补充对接角色」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0307","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0307","basis":"F-D0147-C0307：「会员认可候选，经理完成采纳登记」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0328","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0328","basis":"F-D0147-C0328：「经理复核采纳并发出对接邀请，对方已接受」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0147","candidate_pid":"C0341","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0147-C0341","basis":"F-D0147-C0341：证据载明「候选进入撮合流程，双方约定后续对接」，该配对已进入撮合/产生成交记录，按规范记 3 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0018","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0018","basis":"F-D0148-C0018：证据只有「会员在线下拜访表示“可以安排一次沟通”，并询问候选的医疗健康项目经验与会员运营、跨境贸易方向」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0040","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0040","basis":"F-D0148-C0040：「双方已进入撮合，对接人已交换，会议时间待定」表明撮合已启动，是否成交不影响 3 级判定。"}
+{"demand_pid":"D0148","candidate_pid":"C0048","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0048","basis":"F-D0148-C0048：「会员经理在邮件确认会员“没有合作意向”」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0077","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0077","basis":"F-D0148-C0077：反馈记录「会员表示愿意合作，经理采纳并登记」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0082","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0082","basis":"F-D0148-C0082：证据记录「运营在平台工单回访，会员明确表示“没有合作意向”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0105","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0105","basis":"F-D0148-C0105：该条证据「双方已进入撮合，完成首次对接沟通」已越过采纳阶段进入撮合，判定 3 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0116","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0116","basis":"F-D0148-C0116：证据只有「会员对候选在华东、华北的落地案例与技术合作、供应链采购经验表示兴趣，要求补充案例」这类正向表态，经理尚未登记采纳，止于 1 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0117","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0117","basis":"F-D0148-C0117：「经理复核采纳并发出对接邀请，对方已接受」表明采纳或推荐清单已落地，尚无进入撮合记录，判 2 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0141","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0141","basis":"F-D0148-C0141：证据显示「会员要求关闭该推荐」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0205","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0205","basis":"F-D0148-C0205：反馈中「经理复核后驳回 C0205，备注“赛道不符”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0218","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0218","basis":"F-D0148-C0218：「双方已进入撮合，对接人已交换，会议时间待定」构成撮合或成交记录，为最强业务证据，记 3 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0221","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0221","basis":"F-D0148-C0221：证据明确出现「会员查看需求卡的数字化转型、供应链金融方向与候选的渠道代理、技术合作方式后表示“目前不推进”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0233","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0233","basis":"F-D0148-C0233：反馈中「会员经理在站内信确认会员“不需要此类服务”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0236","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0236","basis":"F-D0148-C0236：「会员回复“稍后了解”，并要求经理转交候选的农业食品项目经验与内容运营、产品共创方向的资料」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0240","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0240","basis":"F-D0148-C0240：采纳动作已登记（「经理复核后采纳 C0240」），仅停留在对接准备，未进入撮合，记 2 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0241","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0241","basis":"F-D0148-C0241：该条只有会员的「会员对候选的农业食品项目经验与数字化转型、SaaS 交付方向表示兴趣，要求补充案例」，采纳动作未登记，按 1 级处理。"}
+{"demand_pid":"D0148","candidate_pid":"C0251","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0251","basis":"F-D0148-C0251：「经理复核后判定赛道不符」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0255","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0255","basis":"F-D0148-C0255：「会员表示愿意合作，经理采纳并登记」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0148","candidate_pid":"C0276","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0276","basis":"F-D0148-C0276：「会员要求关闭该推荐」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0148","candidate_pid":"C0400","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0148-C0400","basis":"F-D0148-C0400：证据显示「经理复核后判定赛道不符」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0001","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0001","basis":"F-D0149-C0001：会员给出「会员查看候选在智能制造、私域增长上的案例与联合营销、供应链采购资源后留下“先保持联系”的意向」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0022","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0022","basis":"F-D0149-C0022：会员给出「会员查看候选近期的活跃度与历史对接成功率后留下“先保持联系”的意向」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0026","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0026","basis":"F-D0149-C0026：该反馈以「会员表示愿意进一步了解，经理已转交资料，尚未提交复核结论」表达弱兴趣，未进入推荐清单或采纳环节，判 1 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0028","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0028","basis":"F-D0149-C0028：「会员查看候选在内容运营、人才培训上的案例与技术合作、供应链采购资源后留下“先保持联系”的意向」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0040","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0040","basis":"F-D0149-C0040：「经理复核后判定区域覆盖不足」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0056","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0056","basis":"F-D0149-C0056：证据显示「会员查看候选在渠道管理、产品共创上的案例与渠道代理、投资孵化资源后表示“目前不推进”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0062","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0062","basis":"F-D0149-C0062：该条证据「双方已完成撮合登记并召开首次会议」已越过采纳阶段进入撮合，判定 3 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0074","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0074","basis":"F-D0149-C0074：证据记录「会员经理在邮件确认会员“没有合作意向”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0099","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0099","basis":"F-D0149-C0099：会员给出「会员查看需求卡的内容运营、私域增长方向与候选的渠道代理、供应链采购方式后留下“先保持联系”的意向」的回应，经理未完成采纳，故为 1 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0100","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0100","basis":"F-D0149-C0100：「经理复核后采纳 C0100」确认经理已复核采纳，撮合记录尚未产生，故判 2 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0187","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0187","basis":"F-D0149-C0187：「经理复核后未推进，备注“预算与投入不匹配”，会员未再回复」表明该配对已被拒绝或复核驳回，未产生采纳与撮合，记 0 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0188","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0188","basis":"F-D0149-C0188：证据记录「会员对需求卡的数字化转型、数据治理方向与候选的联合营销、投资孵化方式表示兴趣，要求补充案例」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0203","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0203","basis":"F-D0149-C0203：「经理采纳并加入推荐清单，尚未发出对接邀请」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0220","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0220","basis":"F-D0149-C0220：证据明确出现「运营在平台工单回访，会员明确表示“没有合作意向”」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0259","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0259","basis":"F-D0149-C0259：「双方进入撮合并完成首轮洽谈」构成撮合或成交记录，为最强业务证据，记 3 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0266","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0266","basis":"F-D0149-C0266：「会员表示愿意合作，经理采纳并登记」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0280","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0280","basis":"F-D0149-C0280：证据显示「经理复核后未推进，备注“预算与投入不匹配”，会员未再回复」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0294","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0294","basis":"F-D0149-C0294：「会员在站内信点击“感兴趣”并留言“愿意进一步了解”」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0149","candidate_pid":"C0310","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0310","basis":"F-D0149-C0310：「会员经理在电话回访确认会员“先不看了”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0149","candidate_pid":"C0311","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0149-C0311","basis":"F-D0149-C0311：证据显示「经理复核后采纳 C0311，推荐理由为候选近期的活跃度与历史对接成功率」，经理已完成复核采纳登记，但撮合未开始，记 2 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0010","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0010","basis":"F-D0150-C0010：经理仅口头同意推荐，系统未登记采纳；会员侧只有“愿意进一步了解”的表态，按 1 级处理。"}
+{"demand_pid":"D0150","candidate_pid":"C0021","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0021","basis":"F-D0150-C0021：「会员经理在站内信确认会员“不感兴趣”」是会员或经理的否定性表态，业务未继续，按 0 级判定。"}
+{"demand_pid":"D0150","candidate_pid":"C0026","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0026","basis":"F-D0150-C0026：「会员表示愿意合作，经理采纳并登记」说明邀请已接受或已加入推荐清单，撮合流程未开始，判 2 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0030","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0030","basis":"F-D0150-C0030：「会员主动询问候选在华中、海外的落地案例与技术合作、供应链采购经验的合作方式，表示愿意进一步沟通」说明会员愿意进一步了解，但尚无复核采纳记录，记 1 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0037","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0037","basis":"F-D0150-C0037：「双方进入撮合并完成首轮洽谈」表明撮合已启动，是否成交不影响 3 级判定。"}
+{"demand_pid":"D0150","candidate_pid":"C0040","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0040","basis":"F-D0150-C0040：「会员主动询问候选近期的活跃度与历史对接成功率的合作方式，表示愿意进一步沟通」尚未转化为采纳或邀请登记，属于待定/弱兴趣，记 1 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0041","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0041","basis":"F-D0150-C0041：反馈中「会员在站内信直接拒绝进一步沟通」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0085","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0085","basis":"F-D0150-C0085：证据载明「经理采纳后双方进入撮合流程，首次会议尚未排期」，该配对已进入撮合/产生成交记录，按规范记 3 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0093","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0093","basis":"F-D0150-C0093：证据记录「会员查看候选的消费零售项目经验与数字化转型、私域增长方向后表示“不感兴趣”」且配对已关闭/驳回，无正向推进，判定 0 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0097","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0097","basis":"F-D0150-C0097：反馈中「会员在邮件回复“先不看了”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0153","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0153","basis":"F-D0150-C0153：反馈中「会员回复“暂不考虑”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0167","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0167","basis":"F-D0150-C0167：反馈中「会员在站内信直接拒绝进一步沟通」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0190","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0190","basis":"F-D0150-C0190：证据明确出现「会员在邮件直接拒绝进一步沟通」，复核为负向结论，按驳回或不感兴趣记 0 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0194","label":3,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0194","basis":"F-D0150-C0194：「候选进入撮合流程，双方约定后续对接」构成撮合或成交记录，为最强业务证据，记 3 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0200","label":1,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0200","basis":"F-D0150-C0200：证据记录「会员在电话回访回复“稍后了解”，要求保留候选在跨境贸易、内容运营上的案例与联合营销、技术合作资源的资料」，仅会员侧意愿，经理未提交复核/未采纳，按 1 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0201","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0201","basis":"F-D0150-C0201：证据显示「经理复核后驳回 C0201，备注“合作方式无法匹配”」，会员不感兴趣或复核未通过，故记 0 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0214","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0214","basis":"F-D0150-C0214：该条反馈以「会员要求关闭该推荐」收尾，属于明确负向反馈，按 0 级处理。"}
+{"demand_pid":"D0150","candidate_pid":"C0263","label":2,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0263","basis":"F-D0150-C0263：反馈记录「会员认可候选，经理完成采纳登记」，复核采纳后安排对接，撮合未登记，记 2 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0272","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0272","basis":"F-D0150-C0272：反馈中「会员查看需求卡的会员运营、产品共创方向与候选的渠道代理、技术合作方式后表示“不需要此类服务”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}
+{"demand_pid":"D0150","candidate_pid":"C0279","label":0,"annotator_id":"ANN-B-06","evidence_id":"F-D0150-C0279","basis":"F-D0150-C0279：反馈中「经理复核后驳回 C0279，备注“合作方式无法匹配”」构成拒绝/驳回依据，无采纳与撮合记录，判 0 级。"}

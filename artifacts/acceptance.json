@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "all_passed": true,
+  "tests_passed": 32,
+  "started_at": "2026-11-26T14:04:38+00:00",
+  "finished_at": "2026-11-26T14:05:58+00:00",
+  "started_artifact": "artifacts/acceptance-started.json",
+  "started_sha256": "acb3b6d37f0491e3cad749ba3523c0041f2a5b23ed0c064a03ce17019b478f98",
+  "db_ready": true,
+  "steps": [
+    {
+      "name": "environment",
+      "display": "read local runtime versions",
+      "exit_code": 0,
+      "duration_seconds": 0.0,
+      "result": "PASS"
+    },
+    {
+      "name": "migration_upgrade",
+      "display": "python -m alembic upgrade head",
+      "exit_code": 0,
+      "duration_seconds": 2.408,
+      "result": "PASS"
+    },
+    {
+      "name": "generator_repro",
+      "display": "python scripts/generate_eval_set.py --check",
+      "exit_code": 0,
+      "duration_seconds": 0.84,
+      "result": "PASS"
+    },
+    {
+      "name": "feedback_consistency",
+      "display": "python scripts/check_feedback.py --json artifacts/feedback-check.json",
+      "exit_code": 0,
+      "duration_seconds": 0.334,
+      "result": "PASS"
+    },
+    {
+      "name": "pytest",
+      "display": "TEST_DATABASE_URL=<database-url> python -m pytest -q",
+      "exit_code": 0,
+      "duration_seconds": 50.68,
+      "result": "PASS"
+    },
+    {
+      "name": "kappa_recompute",
+      "display": "python scripts/compute_kappa.py --database-url <database-url> --json artifacts/annotation-metrics.json",
+      "exit_code": 0,
+      "duration_seconds": 0.893,
+      "result": "PASS"
+    },
+    {
+      "name": "validator",
+      "display": "python scripts/validate_eval.py --database-url <database-url> --json artifacts/validation.json",
+      "exit_code": 0,
+      "duration_seconds": 3.073,
+      "result": "PASS"
+    },
+    {
+      "name": "negative_probes",
+      "display": "python scripts/negative_probe.py --database-url <database-url> --json artifacts/negative-probe.json",
+      "exit_code": 0,
+      "duration_seconds": 13.859,
+      "result": "PASS"
+    },
+    {
+      "name": "annotation_spec",
+      "display": "python scripts/check_spec.py --json artifacts/spec-check.json",
+      "exit_code": 0,
+      "duration_seconds": 0.179,
+      "result": "PASS"
+    },
+    {
+      "name": "pii_scan",
+      "display": "python scripts/scan_pii.py --json artifacts/pii-scan.json",
+      "exit_code": 0,
+      "duration_seconds": 1.227,
+      "result": "PASS"
+    }
+  ],
+  "failures": [],
+  "metrics": {
+    "rows": 4000,
+    "demands": 200,
+    "pairs_per_demand": {
+      "20": 200
+    },
+    "feature_columns": 9,
+    "server_version": "16.2",
+    "revision": "0001_match_eval",
+    "kappa": 0.990765,
+    "disagreements": 25,
+    "adjudicated": 25,
+    "consensus": 3975,
+    "consensus_overridden": 0,
+    "spec_positive": 12,
+    "spec_negative": 12,
+    "pii_findings": 0,
+    "negative_cases": 6,
+    "feedback_excluded": 922,
+    "pytest_passed": 32
+  },
+  "evidence_manifest": "artifacts/evidence-manifest.json",
+  "acceptance_report": "artifacts/ACCEPTANCE.md",
+  "dataset_note": "All demand cards, candidates and features are synthetic; labels come from independent AI annotation sessions, not human annotators."
+}
